@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.4",
-  "notes": "هذي النسخة بيها البحث، والثيمات، والوصفات، وشاشة البداية.\n\n- البحث عن أي أمر من المربع الي فوق أو بـ Ctrl+Shift+K. تكتب بالعربي أو بالإنجليزي، والبحث ما يتأثر بالتشكيل والهمزات. جنب النتائج يطلع الأمر كامل وشرح كل خيار بيه.\n- تبويب الوصفات باليسار: 8 مهام جاهزة، مثل فحص سيرفر كامل، وفحص موقع ويب، وكسر هاشات NTLM، وكسر كلمة سر WiFi. كل مهمة خطوات بالترتيب، تضغط الخطوة وتنكتب بالتيرمنال.\n- الإعدادات صارت بيها أقسام:\n  - المظهر: 8 ثيمات، تتطبق على التطبيق والتيرمنال فوراً.\n  - التيرمنال: حجم الخط، ومسار قائمة الكلمات لأوامر Hashcat.\n  - الاختصارات: قائمة بكل الاختصارات.\n  - الأدوات: تشوف بيها إذا الأداة مثبتة.\n  - التحديثات: صار بيها خيار تطفي الفحص التلقائي.\n- إذا nmap أو hashcat مو مثبتة، التطبيق يكلك، ويكتبلك أمر التثبيت بالتيرمنال حتى تشغّله بنفسك.\n- شاشة بداية جديدة: رمز NR يرسم نفسه، وبعدها يطلع اسم NIGHT ROOT. تختفي وحدها أول ما يجهز التيرمنال، وأي زر يتخطاها.\n",
-  "pub_date": "2026-12-04T13:58:45Z",
+  "version": "0.1.0-beta.5",
+  "notes": "بهذي النسخة صار التطبيق يدعم الإنجليزي.\n\n- من الإعدادات، قسم اللغة، تختار عربي أو إنجليزي. التغيير يصير فوراً ويبقى محفوظ.\n- الواجهة تنقلب حسب اللغة: العربي من اليمين لليسار، والإنجليزي من اليسار لليمين.\n- شرح الأوامر، والتصنيفات، وشرح كل خيار، والوصفات، كلها صار إلها نسخة إنجليزية. الأوامر نفسها تبقى مثل ما هي.\n- البحث يلكى الأوامر بالعربي والإنجليزي، مهما كانت لغة الواجهة.\n\nThis version adds English. Pick the language from Settings, under Language. The layout, the command explanations and the recipes all switch, and search works in both languages.\n",
+  "pub_date": "2026-12-04T14:25:54Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.4/night-root_0.1.0-beta.4_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEU3K1BzTllmaHRqczd6VnRQZUtvdFJ2YkdCTU51TVJJL1hjbVFYdVo0WTkwMGprWGtwWmdJM0YraUx2ZjB0UmZtMDJ5a2l5eWcrZndHZElnaXpJelFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkyNjA1CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjRfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS40CnlZSkZLM0x6YVJVbTlKMTdqS3l4RkhGK0h5SHg4bGRKM2Q1K2JGQWtFYnJXL1VRQkE5TDFsUncxRnFHN3RxbkdlZ0xRbVRiMmhlYnV6eVBtcE5OTkJRPT0K"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.5/night-root_0.1.0-beta.5_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbExhYk1PSE5IVHFnalh2UjE0R3h5RUhIQVdSM0JzTXhlQ3BCMUsrRHNlRysxS2xjWnpYMEFlTmFkeEM2MHFEc0Nhbm5OTHh6ZGxEbGNaMlBGWEFKRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MjM2CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjVfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS41Ck9KVitjSmNyb0tVSWdtMC9Wek5wVGNreGxqMWZtUyswMkNDQWFPQThtbmxDelFXTENMb3lWa3RBeFdMejZNYUQvcnJMaXlERjJwdG1tdFoyWmpYK0NRPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.4/night-root_0.1.0-beta.4_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEdzb1NQZ0VtQmMwRnh2S2RKa0Q5VWYvT08xYjYwbVp1TFVhNVJHaGFybEpISWlTR3hBMVFGaDk4blJFL0wxTDVvNlRPeGZnbXNTVXBDMWUzZlNqUFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkyNjA1CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjRfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjQKaU5kYnBpTzNMYWVIamwzeWptWFJQcDl5allKbFdCUFNhUS93ejZ1OWZMREFyL0hEQWJZQkQ3VG9sdXNMMzF6YXB1RHpOSHorOEJlUkt3WTVHdUlyQmc9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.5/night-root_0.1.0-beta.5_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1SZzBYMWJTSnJLandpeWZ5cE1UaThSZzA1OERJdmdDdkYzUDVtOCtIMkd0a0NvbTFEclhkaFN0TzFUZi9mNkszMXhvR2M4YVBLVVVpSkFvbHVQNHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MjM2CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjVfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjUKTTJhOVQ4Y3V6Vm5mZVpMUEJuVG9ha1loeGJaeXJzdVZvV2g2UWxtYmt1UTFQaThNaUEzcU9OWk9LWDAxbXJIdms4cG9jMEppS1BnQlc2KzdpM2FXRFE9PQo="
     }
   }
 }
