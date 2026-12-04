@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0-beta.1",
+  "notes": "أول نسخة تجريبية من NIGHT ROOT 🌙\n\n- تيرمنال Kali حقيقي مدمج داخل التطبيق (نفس الـ shell الخاص بك: zsh أو bash).\n- دعم كامل للعربي داخل التيرمنال.\n- زر الإعدادات ⚙️ (أو Ctrl+,) ← التحديثات: تحقق من النسخ الجديدة وحدّث بضغطة زر. كل تحديث موقّع رقمياً.\n\nقادم في النسخ الجاية: سلايد الأدوات (Nmap و Hashcat)، الوصفات الجاهزة، المفضلات، البحث بـ Ctrl+K، والثيمات.\n",
+  "pub_date": "2026-12-04T12:19:34Z",
+  "platforms": {
+    "linux-x86_64-deb": {
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.1/night-root_0.1.0-beta.1_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEh6T0p4VjZsK1Z3ODZXRzdIVVNrVDFNRGxROW5FS0YxcnAzTDhzYUtreUc2TlM3b0l4QWE3VEpHZEY3dks1cjdWUmF0bTdQY1plOFVPcE5JWnZ5TVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg2NzA0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjFfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS4xCncxRzNzd3hzY2FJWkNOMGt0R3ljVkVVSXo1OE16U0pDNVFkVkdLcXBBNkFodDVUL3E5SXRyZFRBcjIvTHlSZ2ZqWmdyT2pSMlp0RVhJN28vRVRYbERnPT0K"
+    },
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.1/night-root_0.1.0-beta.1_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE5ORTNNOFVoR1pDeU9DTGc1T2RGVk1HTVNVSzBKTk9ObDNKWmVSV2VGQnE0L2dCZld0K3krOWpyRW5VOTBvWHNpY0V6OWdFNEwwc3BoMXh1R2RRQWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg2NzA0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjEKVWt0V1hsTlg5VHRYTVNVR3lZWk1pUEdqRUQzdDdtY2lRWmdOS0x2NUg2SEEyQWQwTERrcExYNU9Dcmh3RUZmYkhSVkhtYkhmSGdDRmNMYUMrNkxoQmc9PQo="
+    }
+  }
+}
