@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.6",
-  "notes": "كل أداة صارت تطلع بأيقونتها الأصلية، نفس الي تشوفها بقائمة Kali.\n\n- الأيقونات تطلع بقائمة الأدوات، وبرأس سلايد الأوامر، وبنتائج البحث، وبقسم الأدوات بالإعدادات.\n- التطبيق ياخذ الأيقونة من جهازك ومن الثيم الي مستخدمه، فإذا غيّرت ثيم الأيقونات بـ Kali تتغير هنا هم.\n- الأداة الي ما إلها أيقونة بجهازك تبقى بحروفها المختصرة مثل قبل.\n\nEach tool now shows its own icon, the same one the Kali menu uses. The icon comes from your installed icon theme; tools without one keep their initials.\n",
-  "pub_date": "2026-12-04T15:30:11Z",
+  "version": "0.1.0-beta.7",
+  "notes": "بهذي النسخة تكدر تركّب أوامرك بنفسك، وتخصص شكل التطبيق أكثر.\n\n- بسلايد Nmap وHashcat صار أكو تبويب \"المُركّب\". بيه كل خيارات الأداة، وكل خيار وياه شرحه. تختار الخيارات والأمر يتركب قدامك، وبعدها تدرجه بالتيرمنال أو تنسخه أو تحفظه بأوامرك.\n- المُركّب يمنع الخيارات الي تتعارض ويكلك السبب، ويحط sudo وحده إذا اخترت خيار يحتاج root.\n- \"اشرح أمر\": تلصق أي أمر ويطلعلك جزء جزء ويا معناه. وإذا تريد تعدّله، تفتحه بالمُركّب.\n- بأعلى كل أداة صار أكو \"آخر ما استخدمت\" و\"الأكثر استخداماً\". السجل محفوظ بجهازك بس، وتكدر تمسحه من الإعدادات.\n- علامة \"شائع\" على الأوامر الأساسية، وزر \"الشائعة فقط\".\n- قائمة الأدوات تكدر ترتبها حسب استخدامك.\n- تكدر تكبّر وتصغّر الأعمدة بسحب الحد بينهم. دبل كلك على الحد يرجّعه للأصل.\n- من الإعدادات، قسم المظهر، تختار: الأوامر قائمة أو مربعات، الشكل مريح أو مضغوط، وشرح الخيارات يبين دائماً أو بس لما تأشر عليه.\n\nThis version adds a command builder for Nmap and Hashcat (pick options, see the command built live, insert, copy or save it) and \"Explain a command\". It also adds Recently used / Most used, a Common tag, resizable columns and display options.\n",
+  "pub_date": "2026-12-04T18:43:59Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.6/night-root_0.1.0-beta.6_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEpYbDRLaWpVWFA1L1FPbDBBR3lIUWgzQkxkK2xxMWVtRHJOS1JqamlxaXNOWDNwNGRVSmpUMStOTXIrNnI0Ym5qcWdQV2tRbnJLUlQ4QTUzYTZsY3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MDc3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjZfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS42CkpKeGNNSUc0ZGJROG1EVEtCdzFOdzl6bzNOSW5DN0ptSitOdGZZZ215a2J0UHJSVFJ4Wi84S0xCZmtyaGQ3T2ttYnRsemU2elpxZjJMQ0hrendXbEFBPT0K"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.7/night-root_0.1.0-beta.7_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEY0QlE1OWQxeFYxQkNPcHpseldIUEpyV2lVdUZZWFh4WE5XTmhkM0FMY3hVUmVJRll2WDNjZUhMaWNpRVArMHpyeGlTenpBRFBieW9JbFlMTndCZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5NzI0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjdfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS43Ckl0V2JRYlBQMzZrK2dMVVR6NzRYR21pYzlRckdhTWlYK0Z3Nzh1d1BJWDBMZXhUOWxSakVyQTFnWFhwcVlaSGZzMUtnMTlUV2NRc2VFcG03dlY0WEJRPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.6/night-root_0.1.0-beta.6_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1OT2IxUnRLaWZTVzFMeVRnQS9mUTdSc0pFS1ErT0FWTGx3c3RubWZCMTluUGU4ZUVRWlE0aitKTFBJYkdiWmtnSURpeUNPQXIzMDVwWTYwZWNrMFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MDc3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjYKUzFtU2o2V3g4aTBXUlhRM1lZRDlyaWEwREd2MU9xc21vRkJ3VGFvQjBBVWdVYkpXNkowK0hDYXA0MnhjY1ZSRTMyMFg2VG5GaXlpVGxUR1JzOUtqQWc9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.7/night-root_0.1.0-beta.7_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEwzQm5HRS9JcHhLbUFveUdEK1hnSVphQVpNMU5WdFBZQ1N0S0J4dk9XSVFDKzFERHRnSXF4MUlJSWZMMUFvQ3NrY3FOSnFHLy8ybGZqSlNNUlVqU2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5NzI0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjdfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjcKTmtFNGxCWHN5VDlyNUNyUkpVazd1M2Z0eUNlZFV0OFUvSmlZdUhvZGpKQXlyaDBkYUh6RURWSE1OeVY3UmJXY2t5SjdJcmZKR1hpdnBrWnhmaFYzREE9PQo="
     }
   }
 }
