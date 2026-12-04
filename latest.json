@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.5",
-  "notes": "بهذي النسخة صار التطبيق يدعم الإنجليزي.\n\n- من الإعدادات، قسم اللغة، تختار عربي أو إنجليزي. التغيير يصير فوراً ويبقى محفوظ.\n- الواجهة تنقلب حسب اللغة: العربي من اليمين لليسار، والإنجليزي من اليسار لليمين.\n- شرح الأوامر، والتصنيفات، وشرح كل خيار، والوصفات، كلها صار إلها نسخة إنجليزية. الأوامر نفسها تبقى مثل ما هي.\n- البحث يلكى الأوامر بالعربي والإنجليزي، مهما كانت لغة الواجهة.\n\nThis version adds English. Pick the language from Settings, under Language. The layout, the command explanations and the recipes all switch, and search works in both languages.\n",
-  "pub_date": "2026-12-04T14:25:54Z",
+  "version": "0.1.0-beta.6",
+  "notes": "كل أداة صارت تطلع بأيقونتها الأصلية، نفس الي تشوفها بقائمة Kali.\n\n- الأيقونات تطلع بقائمة الأدوات، وبرأس سلايد الأوامر، وبنتائج البحث، وبقسم الأدوات بالإعدادات.\n- التطبيق ياخذ الأيقونة من جهازك ومن الثيم الي مستخدمه، فإذا غيّرت ثيم الأيقونات بـ Kali تتغير هنا هم.\n- الأداة الي ما إلها أيقونة بجهازك تبقى بحروفها المختصرة مثل قبل.\n\nEach tool now shows its own icon, the same one the Kali menu uses. The icon comes from your installed icon theme; tools without one keep their initials.\n",
+  "pub_date": "2026-12-04T15:30:11Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.5/night-root_0.1.0-beta.5_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbExhYk1PSE5IVHFnalh2UjE0R3h5RUhIQVdSM0JzTXhlQ3BCMUsrRHNlRysxS2xjWnpYMEFlTmFkeEM2MHFEc0Nhbm5OTHh6ZGxEbGNaMlBGWEFKRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MjM2CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjVfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS41Ck9KVitjSmNyb0tVSWdtMC9Wek5wVGNreGxqMWZtUyswMkNDQWFPQThtbmxDelFXTENMb3lWa3RBeFdMejZNYUQvcnJMaXlERjJwdG1tdFoyWmpYK0NRPT0K"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.6/night-root_0.1.0-beta.6_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEpYbDRLaWpVWFA1L1FPbDBBR3lIUWgzQkxkK2xxMWVtRHJOS1JqamlxaXNOWDNwNGRVSmpUMStOTXIrNnI0Ym5qcWdQV2tRbnJLUlQ4QTUzYTZsY3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MDc3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjZfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS42CkpKeGNNSUc0ZGJROG1EVEtCdzFOdzl6bzNOSW5DN0ptSitOdGZZZ215a2J0UHJSVFJ4Wi84S0xCZmtyaGQ3T2ttYnRsemU2elpxZjJMQ0hrendXbEFBPT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.5/night-root_0.1.0-beta.5_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1SZzBYMWJTSnJLandpeWZ5cE1UaThSZzA1OERJdmdDdkYzUDVtOCtIMkd0a0NvbTFEclhkaFN0TzFUZi9mNkszMXhvR2M4YVBLVVVpSkFvbHVQNHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MjM2CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjVfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjUKTTJhOVQ4Y3V6Vm5mZVpMUEJuVG9ha1loeGJaeXJzdVZvV2g2UWxtYmt1UTFQaThNaUEzcU9OWk9LWDAxbXJIdms4cG9jMEppS1BnQlc2KzdpM2FXRFE9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.6/night-root_0.1.0-beta.6_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1OT2IxUnRLaWZTVzFMeVRnQS9mUTdSc0pFS1ErT0FWTGx3c3RubWZCMTluUGU4ZUVRWlE0aitKTFBJYkdiWmtnSURpeUNPQXIzMDVwWTYwZWNrMFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4MDc3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjYKUzFtU2o2V3g4aTBXUlhRM1lZRDlyaWEwREd2MU9xc21vRkJ3VGFvQjBBVWdVYkpXNkowK0hDYXA0MnhjY1ZSRTMyMFg2VG5GaXlpVGxUR1JzOUtqQWc9PQo="
     }
   }
 }
