@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.2",
-  "notes": "النسخة التجريبية الثانية: سلايد الأدوات 🛠️\n\n- **الشكل الجديد بثلاث أعمدة:** الأدوات يسار، والتيرمنال بالوسط، والأوامر يمين.\n- **Nmap: ‏38 أمر** و**Hashcat: ‏31 أمر**، مقسمة حسب الغرض. كل أمر وياه شرح عربي، وكل خيار بيه مشروح لحاله.\n- اضغط أي أمر وينكتب بالتيرمنال **بدون تنفيذ**، تراجعه وبعدين تضغط Enter.\n- **الهدف الذكي:** اكتب الهدف (IP أو دومين أو شبكة) مرة وحدة بأسفل السلايد، وكل الأوامر تتعبى بيه.\n- مسار قاموس rockyou ينحط تلقائياً بأوامر Hashcat.\n- **نسخ ولصق** بالتيرمنال: Ctrl+Shift+C و Ctrl+Shift+V.\n- **اختصارات:** Ctrl+Shift+B يطوي قائمة الأدوات، وCtrl+Shift+J يفتح ويسكر سلايد الأوامر، وCtrl+, يفتح الإعدادات.\n\nقادم: المفضلة بالنجمة ⭐، والسحب للترتيب، والتعديل والإضافة والحذف.\n",
-  "pub_date": "2026-12-04T12:48:09Z",
+  "version": "0.1.0-beta.3",
+  "notes": "النسخة التجريبية الثالثة: المفضلة والتعديل ⭐\n\n- **النجمة:** اضغط ☆ على أي أمر، ويطير لمجموعة **★ المفضلة** بأعلى القائمة.\n- **رتّب مفضلتك بالسحب.**\n- **★ المفضلة فقط:** يخفي كل شي غير المفضلة.\n- **تبويب المفضلة** (يسار): كل مفضلتك، مجمّعة حسب الأداة.\n- **عدّل أي أمر** بزر القلم ✏️: الأمر، والشرح، والتصنيف.\n- **أضف أوامرك الخاصة** بزر \"+ أمر جديد\"، وتكدر تسوي تصنيف جديد لها.\n- **الحذف** يطلب تأكيد، والمحذوف يرجع بزر \"استعادة المحذوفة\". والأمر المعدّل يرجع لأصله بزر \"استعادة الأصل\".\n- كل شي ينحفظ تلقائياً، وما يضيع لما تحدّث التطبيق.\n\nقادم: البحث السريع بالعربي والإنجليزي.\n",
+  "pub_date": "2026-12-04T13:23:36Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.2/night-root_0.1.0-beta.2_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEM4T2xSQS9NMktsSFBkQklJSFJyTjZ1VWNxOWFqSGhicHk1OC9ud01GQTY2bkN1dUtzUG5OVU1JVzBkbGtmLyt1VjBSd1FLbFNSMFJybEdkSEV3MHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4MzUxCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjJfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS4yCmJZZjFpbElHalhwdGdSblgybU1KR2orZ3pqRm1TcVBtL2xBZEQ4SGlDcUh4VElhbzc3dFZMY3ZUSFdBVks3cWtsT3lQTTFGSkdFVVhjQklmNTNrZ0N3PT0K"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.3/night-root_0.1.0-beta.3_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEZOK2pHTC9MWlZ2NThXR0RJWHJoWldlMkZFM0IyVnVSQzVNUzc4OUlrN0gzUFhnUEVEMmJtemZlYmwvSjQ1MitLWndaSmJ0WVZ2VFh0SGpjbzZjYWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwNDU4CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjNfYW1kNjQuZGViCXZlcnNpb246MC4xLjAtYmV0YS4zCkJRaFJvZzRkTG1DMTJidTUvUVhmbkE2L0FVVENyMTEvM1BnK0VhNUFuOEdteUVkeVFXL2dESDFKV3pVays1NURiMWN6ZmFDTEhpa1I1V00wKzFFR0N3PT0K"
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.2/night-root_0.1.0-beta.2_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1nbmdpMHhUNEVyN2FiV0dFK2V1QzhMVmp5YzJZM0Y4ZDVWVWEzU2lBeEF4YklTWnl5SVhjbVNNb3ZKdDlGbG85L2kxMFIzUjZ6NEFrUzh2RElBc2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg4MzUxCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjIKQUloM1BuL3JqZlU2WDVEdXZvYVFDeGRlR1FXempXNjFGK1RjbldGYmlQeVdzOHBUTVNidnhSMnZMMmFDTkpRZ1l1eGJTbFd4RXBtajYrTjNHQ1BlQ3c9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.3/night-root_0.1.0-beta.3_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE42aVV5R1B4Y1VsTjZIWUprQzFDWWVTcWVBeksvbFoxTXltL1RrZlgwa1gxTnROWkw5djdIQjlrR1NyRkgvYi9tQ0dtNjd1cG9QOVNqLytJT3NCS3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwNDU4CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjNfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMC1iZXRhLjMKTHJmSFFWY3o0NWFFa2I0ZEJlMkhBRkg5N1JFUFg2WlhZbFEzTHBTVkFrN2JGcUhYdmUrZ3ZGRHFpYmhWL1c1N0wzZE01SU1XYWUrQkNOejVDdncxQkE9PQo="
     }
   }
 }
