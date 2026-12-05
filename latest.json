@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.12",
-  "notes": "تعديل صغير على مؤشّر الجلسة.\n\nالنقطة الخضراء الثابتة الي كانت جنب اسم الجلسة (بالتبويب وشريط الحالة) انلغت. صار بدالها علامة محث صغيرة وقت الجلسة ساكنة، وحلقة تدور وقت التيرمنال ينفّذ أمر، ونقطة باهتة لو الجلسة انتهت.\n\nA small change to the session indicator: the static green dot next to the session name (in the tab and the status bar) is gone. It now shows a small prompt chevron when the session is idle, a spinning ring while a command is running, and a dim dot when the session has ended.\n",
-  "pub_date": "2026-12-05T18:49:33Z",
+  "version": "0.1.0-beta.13",
+  "notes": "إضافة مستكشف ملفات للتطبيق.\n\nصار بقائمة الجانب أيقونة جديدة اسمها الملفات، تفتح متصفّح للملفات والمجلدات مثل اللي بمحررات الكود. تكدر تفتح أي مجلد على الجهاز من شريط المسار أو من زر المجلد الرئيسي وزر الجذر، وتتصفّح المجلدات وتشوف الملفات الي بداخلها. تكدر تنشئ ملف جديد أو مجلد جديد، وتعيد تسمية أي ملف أو مجلد، وتحذفه بعد تأكيد. وكل ملف نصّي يفتح بتبويب محرر بوسط النافذة، تعدّله وتحفظه بزر الحفظ أو بالاختصار Ctrl+S، والملفات غير النصّية والكبيرة تنعرض للقراءة فقط مع ملاحظة.\n\nThis release adds a file explorer. A new Files item in the side bar opens a VS Code-style browser for files and folders: open any folder from the path bar or the Home and Root buttons, walk the tree, and create, rename, or delete files and folders. Text files open in a center editor tab where you can edit and save them with the button or Ctrl+S, while binary and very large files are shown read-only with a note.\n",
+  "pub_date": "2026-12-05T23:44:01Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.12/night-root_0.1.0-beta.12_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEx3c21NaFhiZUVXTHIzcytZWFlJRXlRdHZGY2NhZ1p3ZU9welFTSFFiaXkwODVUNWVJcHdlRER5Y29Cam0wV000MTFOZG5nZitWYnVrQU9TWUg0VmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk2NDc0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjEyX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4wLWJldGEuMTIKSUwyY2lhWTM2UFNReEs1VkN5Q3JwdnJNcG8wenlLRGtPOVRtcVRwZTZyalA3T1hUMHZ6dmM4ZE8zdm9YWjlKRXZKTG0wM0JqTVFDVkVvZ3FHeEhLQ1E9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.13/night-root_0.1.0-beta.13_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbFBMYVNWM0JsMHVYb1RXMEVHdkMxaVMzRk9vTDEyNFFYcHAxdlY3L2s5VmkxaVNpc3JPRmNsbzdZc1hhNzh6cTdjdWl6eUpOTTJwRFZvMEx1Qlh1SEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0MTIzCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjEzX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4wLWJldGEuMTMKOElOZ25DTE1TVkZCMkVhZlRoV1I4ZjgrVlh1UmtFZ21JVlUza0NxMXpZdk9ac29ISEo1VEJlNFFQeVNsZ0NZRGJXaUV5NmxFZXM4WVptZVB3emUrQmc9PQo="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.12/night-root_0.1.0-beta.12_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbFBiYVdnTVZoSUdEQWFtcStKSGNDUEJ1WU44UVhEUXJJb05MQ0dGWitGLzI5RGZuUHptRDA5dE5BSUVZdHZ3cnIwV2xLazRmeEt5d3dnbGxnZEppeFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk2NDc0CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjEyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4xMgpZQ05PM1UyNUpoZEdRZEFFQ0lVa05tcFpNTkJtL0NrODBhc2hWZE80dDFpdmJubVBKWjlDekdIdU9jRFREcUExQVNaOC9xenNEcmZGdnU4NTRjVDVEZz09Cg=="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.13/night-root_0.1.0-beta.13_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEFET3A5MjdQZ2Q2a1FFaG5kTnNlYXppcituWWVmYjNuRXRxZVdzLzI2M0lrd3VpMU8zdWtocHVPQlBIeG9JN1F6NDR6THNnVUVXY1NobWlkQ3RHU3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE0MTIzCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjEzX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4xMwpNb04wRlIxNlcyN04zYVRRTEFNZ3NpOVcrWFBnS081Qm8reUU0dTlBNmlNVHprbGkrdDQxR1R3NWFOMGN3RnlYc1JvS0kxaS9hNmlPVHhWT2tXM2hCUT09Cg=="
     }
   }
 }
