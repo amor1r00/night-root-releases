@@ -1,0 +1,211 @@
+# Changelog
+
+English | [العربية](#سجل-الإصدارات)
+
+All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
+
+## 0.1.0-beta.21 (2026-12-07)
+
+- All editions: a redesigned insert-into-terminal button, consistent across the application, with a tooltip and an insert confirmation.
+- Windows: fixed an issue where the terminal could remain blank, most often on the first launch after starting the computer.
+- Windows: hashcat uses NVIDIA graphics cards through WSL 2 (CUDA) on new installations.
+- Windows: the Kali root directory stays free of temporary folders left by WSL after an unexpected shutdown.
+
+## 0.1.0-beta.20 (2026-12-07)
+
+- Windows: complete in-app setup that installs official Kali Linux on WSL 2 as a private, isolated distribution, creates the user account and configures the system.
+- Windows: the Kali environment now matches a standard installation, including zsh, the Kali prompt, the home folders and the official tool icons.
+- Windows: the file explorer opens the Kali file system from its root, with no Windows drives mounted inside Kali.
+- Windows: optional tool installation with live progress, clear guidance for common problems, and resumable setup.
+- Windows: improved terminal reliability.
+- All editions: all Arabic text revised into formal Modern Standard Arabic.
+
+## 0.1.0-beta.19 (2026-12-06)
+
+- New Windows edition that runs on Kali Linux through WSL 2.
+
+## 0.1.0-beta.18 (2026-12-06)
+
+- New interface language option: English with Arabic command notes.
+
+## 0.1.0-beta.17 (2026-12-06)
+
+- New System basics group with everyday terminal commands.
+- Additional Kali tools across scanning, cracking, wireless and authentication.
+- CrackMapExec replaced by its maintained successor, NetExec.
+
+## 0.1.0-beta.16 (2026-12-06)
+
+- GPU acceleration on Linux is now chosen per machine, with a new setting to override it.
+
+## 0.1.0-beta.15 (2026-12-06)
+
+- Clearer left-to-right layout for the tools list.
+
+## 0.1.0-beta.14 (2026-12-06)
+
+- File explorer refinements: tree view, file-type icons and a context menu.
+
+## 0.1.0-beta.13 (2026-12-05)
+
+- New file explorer and text editor.
+
+## 0.1.0-beta.12 (2026-12-05)
+
+- Clearer terminal session status indicator.
+
+## 0.1.0-beta.11 (2026-12-05)
+
+- Interface scaling, font selection, a Diagnostics page and an automatic workaround for a Linux display issue.
+
+## 0.1.0-beta.10 (2026-12-05)
+
+- Redesigned workspace with a tool tree, terminal panel, tabbed editor and command library.
+- Custom paths, tools and recipes.
+
+## 0.1.0-beta.9 (2026-12-05)
+
+- Multiple terminal tabs.
+- Learning pages for each tool.
+
+## 0.1.0-beta.8 (2026-12-04)
+
+- Eleven additional tools.
+
+## 0.1.0-beta.7 (2026-12-04)
+
+- Command builder and command explainer.
+- Recently used, most-used and common commands; resizable panels and layout options.
+
+## 0.1.0-beta.6 (2026-12-04)
+
+- Official Kali menu icons for each tool.
+
+## 0.1.0-beta.5 (2026-12-04)
+
+- Arabic and English interface.
+
+## 0.1.0-beta.4 (2026-12-04)
+
+- Command search, color themes, recipes and a launch screen.
+
+## 0.1.0-beta.3 (2026-12-04)
+
+- Favorites, command editing and drag-and-drop ordering.
+
+## 0.1.0-beta.2 (2026-12-04)
+
+- Command library panel, starting with Nmap and Hashcat.
+
+## 0.1.0-beta.1 (2026-12-04)
+
+- First release: an integrated Kali terminal.
+
+---
+
+<div dir="rtl">
+
+## سجل الإصدارات
+
+[English](#changelog) | العربية
+
+أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.21 (2026-12-07)
+
+- جميع النسخ: إعادة تصميم زر الإدراج في الطرفية وتوحيده في التطبيق كله، مع تلميح باسمه وتأكيد للإدراج.
+- ويندوز: إصلاح مشكلة كانت تبقى فيها الطرفية فارغة، ولا سيما عند أول تشغيل بعد بدء تشغيل الجهاز.
+- ويندوز: تستخدم أداة hashcat بطاقات الرسوميات من NVIDIA عبر WSL 2 (CUDA) في التثبيتات الجديدة.
+- ويندوز: يبقى المجلد الجذر في كالي خالياً من المجلدات المؤقتة التي يتركها WSL بعد الإيقاف المفاجئ.
+
+### 0.1.0-beta.20 (2026-12-07)
+
+- ويندوز: تجهيز كامل من داخل التطبيق يثبّت كالي لينكس الرسمية على WSL 2 بوصفها توزيعة خاصة ومعزولة، وينشئ حساب المستخدم، ويهيّئ النظام.
+- ويندوز: أصبحت بيئة كالي مطابقة للتثبيت القياسي، بما في ذلك zsh وموجّه كالي والمجلدات المنزلية وأيقونات الأدوات الرسمية.
+- ويندوز: يفتح مستعرض الملفات نظام ملفات كالي من جذره، دون ربط أقراص ويندوز داخل كالي.
+- ويندوز: تثبيت اختياري للأدوات مع عرض التقدم مباشرة، وإرشادات واضحة للمشكلات الشائعة، واستئناف التجهيز عند انقطاعه.
+- ويندوز: تحسين موثوقية الطرفية.
+- جميع النسخ: مراجعة جميع النصوص العربية وصياغتها بالعربية الفصحى الرسمية.
+
+### 0.1.0-beta.19 (2026-12-06)
+
+- نسخة جديدة لويندوز تعمل على كالي لينكس عبر WSL 2.
+
+### 0.1.0-beta.18 (2026-12-06)
+
+- خيار لغة جديد للواجهة: الإنجليزية مع شرح الأوامر بالعربية.
+
+### 0.1.0-beta.17 (2026-12-06)
+
+- مجموعة جديدة لأساسيات النظام تضم أوامر الطرفية اليومية.
+- أدوات إضافية من كالي في الفحص والكسر والشبكات اللاسلكية والمصادقة.
+- استبدال CrackMapExec بخليفتها المدعومة NetExec.
+
+### 0.1.0-beta.16 (2026-12-06)
+
+- اختيار تسريع بطاقة الرسوميات على لينكس بحسب كل جهاز، مع إعداد جديد لتجاوزه.
+
+### 0.1.0-beta.15 (2026-12-06)
+
+- تخطيط أوضح لقائمة الأدوات من اليسار إلى اليمين.
+
+### 0.1.0-beta.14 (2026-12-06)
+
+- تحسينات على مستعرض الملفات: عرض شجري، وأيقونات لأنواع الملفات، وقائمة سياقية.
+
+### 0.1.0-beta.13 (2026-12-05)
+
+- مستعرض ملفات ومحرّر نصوص جديدان.
+
+### 0.1.0-beta.12 (2026-12-05)
+
+- مؤشر أوضح لحالة جلسات الطرفية.
+
+### 0.1.0-beta.11 (2026-12-05)
+
+- تغيير حجم الواجهة، واختيار الخط، وصفحة للتشخيص، ومعالجة تلقائية لمشكلة عرض على لينكس.
+
+### 0.1.0-beta.10 (2026-12-05)
+
+- إعادة تصميم بيئة العمل بشجرة أدوات ولوحة طرفية ومحرّر بتبويبات ومكتبة أوامر.
+- مسارات وأدوات ووصفات مخصّصة.
+
+### 0.1.0-beta.9 (2026-12-05)
+
+- تبويبات متعددة للطرفية.
+- صفحات تعليمية لكل أداة.
+
+### 0.1.0-beta.8 (2026-12-04)
+
+- إحدى عشرة أداة إضافية.
+
+### 0.1.0-beta.7 (2026-12-04)
+
+- مُركِّب الأوامر وشرح الأوامر.
+- الأوامر المستخدمة مؤخراً والأكثر استخداماً والشائعة، ولوحات قابلة لتغيير الحجم، وخيارات للتخطيط.
+
+### 0.1.0-beta.6 (2026-12-04)
+
+- أيقونات قائمة كالي الرسمية لكل أداة.
+
+### 0.1.0-beta.5 (2026-12-04)
+
+- واجهة بالعربية والإنجليزية.
+
+### 0.1.0-beta.4 (2026-12-04)
+
+- البحث في الأوامر، وسمات الألوان، والوصفات، وشاشة البدء.
+
+### 0.1.0-beta.3 (2026-12-04)
+
+- المفضلة، وتعديل الأوامر، وترتيبها بالسحب والإفلات.
+
+### 0.1.0-beta.2 (2026-12-04)
+
+- لوحة مكتبة الأوامر، بدءاً بأداتي Nmap وHashcat.
+
+### 0.1.0-beta.1 (2026-12-04)
+
+- الإصدار الأول: طرفية كالي مدمجة.
+
+</div>
