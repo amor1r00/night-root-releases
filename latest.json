@@ -1,15 +1,15 @@
 {
-  "version": "0.1.0-beta.14",
-  "notes": "تحسين شكل مستكشف الملفات.\n\nمستكشف الملفات صار أقرب بشكله وطريقة استعماله لمحررات الكود. المجلدات تنفتح بسهم طي، والملفات الها أيقونات ملوّنة حسب نوعها، مع خطوط خفيفة تبيّن التداخل. الإنشاء وإعادة التسمية والنسخ والحذف صارت من قائمة تطلع بزر الماوس الأيمن، والحذف يسأل تأكيد بنافذة بالوسط قبل ما يمشي. وشجرة الملفات تنعرض من اليسار لليمين حتى تنقرأ المسارات طبيعي حتى لو الواجهة عربية. وانصلح عيب كان يخلي طبقة باهتة تظهر فوق الصفوف وخلف بعض الأيقونات على بعض الأنظمة.\n\nThis release polishes the file explorer so it looks and behaves more like a code editor: folders expand with a twisty, files carry colored type icons with faint indent guides, and create, rename, copy and delete now live in a right-click menu with a centered delete confirmation. The tree is shown left-to-right so paths read naturally, and a rendering glitch that drew a faint layer over the rows and behind some icons on certain systems is fixed.\n",
-  "pub_date": "2026-12-06T00:38:57Z",
+  "version": "0.1.0-beta.15",
+  "notes": "قائمة الأدوات صارت من اليسار لليمين.\n\nقائمة الأدوات على اليسار كانت تنعرض من اليمين لليسار، وصارت الآن من اليسار لليمين حتى تنقرأ أوضح: سهم الطي والأيقونات على اليسار، وأرقام الأوامر على اليمين، والعنوان والأزرار مرتبة مثل مستكشف محررات الكود. باقي الواجهة ظلت عربية من اليمين لليسار مثل ما هي.\n\nThis release lays out the tools list on the left side from left to right so it reads more clearly: the expand twisty and icons sit on the left, the command counts on the right, and the heading and action buttons line up like a code editor's explorer. The rest of the interface stays right-to-left in Arabic.\n",
+  "pub_date": "2026-12-06T00:53:27Z",
   "platforms": {
     "linux-x86_64-deb": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.14/night-root_0.1.0-beta.14_amd64.deb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEh5Ry9GWlNKWmEyQURRWmxnQWQ2aXdKYlBucWxTT1RlbXNNbmRzS3ZRQmYxZjF6L08xSWp3U3BhdXh5Z2NlSVJhT1d5citIcGZwaTlITUtnZHlubkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE3NDIzCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjE0X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4wLWJldGEuMTQKaTVpMUhtSjk2TVFEcDBRMi9tc3FHNmdidTBiL2hYWTRnemlmVDBibG1RKytoaUNLZ01yNzQyZzFUQ2Jjb3F1U1l6Y2Vxb1plWU0wSUZIR0JhSHlJRGc9PQo="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.15/night-root_0.1.0-beta.15_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbElaS0VUbnVkOGhjaWphK3BFbzRrVzRvSVorS2p4VjNTUjA4VGJMQ0o1aFhzckcwREhNbkNHZmZ4ejZRQk5YbjlqWFM3SDNlVVQwdlE1Q3lNQ2pQM1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE4Mjc5CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjE1X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4wLWJldGEuMTUKVnZUMVFPWkVpZDhBalprRzFmN1ZBc2dncjgzMlg3QmpkeHBMUzMrZXFGZkdjS2p0UkQrVlV5Tms2dHpnamtNQ3VvbThwYnZpdUlRMTViWmpzSG9xQUE9PQo="
     },
     "linux-x86_64-appimage": {
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.14/night-root_0.1.0-beta.14_amd64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEVXVlRrNW8ydTJhazBvYVZNaFBiQzRXSW4zZk56N2JUbERKaEtrM1NLWVFYVzVxanpMVmVsNnZhL2hFSWtoRTVvZ1lKUEhVYVVrcHl3RW5JV2huNVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE3NDIzCWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjE0X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4xNAoram9Sa0M3U0NVczBaYloxNnQ2QWx0TkFUcEtLN1BjTjhhM0s2VjJxNTFGZGNMZ2YwRmdqZG5jd0E4TEl2V3Z1SStlMGEzTGV2TG16MmVYbEdRV0JEZz09Cg=="
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.15/night-root_0.1.0-beta.15_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE5jbjNUQjdERVo4d1UzbjRpU0RwZjZUSmcxWmRDQ3NPR2UzWDByMzc4eDRaOVVLNWJyVTNHcDN1NkIrejl2Z3RMdk9GRkdSYVY0MGhtYUtKNnVaM3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE4Mjc5CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjE1X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS4xNQpDdFE1K2xEWld3eGdEVDA1Tk5rbE5oemo0dlpzR203RFBaQjM3NnAzNCtJWTZ3YzVXUTVuRVZEZFhPWlIzVzIrL2NmbGx4blZuOWlzbWZJMzBLYUdDQT09Cg=="
     }
   }
 }
