@@ -58,6 +58,7 @@ The terminal, tools and files are Kali in both editions. On Windows, the applica
 
 - Favorites, custom commands, custom tools and custom recipes.
 - A file explorer and text editor that open the Kali file system directly.
+- Quick file search by name, in the open folder or across the whole system.
 - Most-used and recently used commands, resizable panels, list or grid layouts, and adjustable density.
 
 ### Personalization

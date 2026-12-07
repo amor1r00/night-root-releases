@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.22 (2026-12-07)
+
+- All editions: quick file search in the Files panel, in the open folder or across the whole system, with ranked results and keyboard navigation.
+- Windows: setup installs Kali's standard wordlists, including rockyou.txt.gz.
+
 ## 0.1.0-beta.21 (2026-12-07)
 
 - All editions: a redesigned insert-into-terminal button, consistent across the application, with a tooltip and an insert confirmation.
@@ -110,6 +115,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.22 (2026-12-07)
+
+- جميع النسخ: بحث سريع عن الملفات في لوحة الملفات، في المجلد المفتوح أو في النظام كله، مع ترتيب النتائج والتنقل بلوحة المفاتيح.
+- ويندوز: يثبّت التجهيز قوائم الكلمات القياسية في كالي، ومنها rockyou.txt.gz.
 
 ### 0.1.0-beta.21 (2026-12-07)
 
