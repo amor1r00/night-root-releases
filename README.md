@@ -36,6 +36,7 @@ The terminal, tools and files are Kali in both editions. On Windows, the applica
 - A real Kali terminal with multiple tabs, the standard zsh shell and the familiar Kali prompt.
 - Commands are inserted for review and never executed on their own.
 - Terminal sessions keep running in the background while you switch tabs.
+- Organized output: one button turns a session's output into cards per command, with structured results for tools such as Nmap, Gobuster, ffuf, Hydra, Hashcat and John the Ripper, and exports them as a Markdown report.
 
 ### Command library
 

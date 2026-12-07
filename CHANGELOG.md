@@ -4,6 +4,10 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.23 (2026-12-07)
+
+- All editions: organized output view in the terminal panel, with one card per command, structured results for Nmap, Gobuster, ffuf, Dirb, feroxbuster, Hydra, Medusa, Hashcat and John the Ripper, filtering, search and Markdown export.
+
 ## 0.1.0-beta.22 (2026-12-07)
 
 - All editions: quick file search in the Files panel, in the open folder or across the whole system, with ranked results and keyboard navigation.
@@ -115,6 +119,10 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.23 (2026-12-07)
+
+- جميع النسخ: عرض المخرجات المرتّبة في لوحة الطرفية، ببطاقة لكل أمر، ونتائج منظّمة لأدوات Nmap وGobuster وffuf وDirb وferoxbuster وHydra وMedusa وHashcat وJohn the Ripper، مع التصفية والبحث والتصدير بصيغة Markdown.
 
 ### 0.1.0-beta.22 (2026-12-07)
 
