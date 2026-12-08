@@ -4,6 +4,10 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.27 (2026-12-08)
+
+- All editions: the automation scope and its exclusions are managed in one table, with bulk paste, import from a text or CSV file, per-row validation and coverage, switching between in scope and excluded, a summary, and automatic removal of duplicates.
+
 ## 0.1.0-beta.26 (2026-12-08)
 
 - All editions: built-in browser opened from a new box in the top bar, with a scope indicator, add-to-scope, and one-click tool commands for the current site; isolated from the application.
@@ -138,6 +142,10 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.27 (2026-12-08)
+
+- جميع النسخ: إدارة النطاق المصرّح به في الأتمتة واستثناءاته في جدول واحد، مع اللصق الجماعي، والاستيراد من ملف نصي أو ملف CSV، والتحقق من كل صف وعرض ما يغطيه، والتبديل بين ضمن النطاق ومستثنى، وملخص شامل، وتجاهل المكرر تلقائياً.
 
 ### 0.1.0-beta.26 (2026-12-08)
 
