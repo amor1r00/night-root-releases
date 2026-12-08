@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.24 (2026-12-08)
+
+- All editions: Smart automation, a new sidebar section that runs multi-step operations inside Kali within an authorized scope, with Assist and Supervised modes, five risk levels with approval gates, eight read-only starter strategies, custom strategies, deduplicated findings, Stop all, resume, and a tamper-evident audit log.
+- All editions: faster file search across the whole system, with matching of partial and slightly misspelled names.
+
 ## 0.1.0-beta.23 (2026-12-07)
 
 - All editions: organized output view in the terminal panel, with one card per command, structured results for Nmap, Gobuster, ffuf, Dirb, feroxbuster, Hydra, Medusa, Hashcat and John the Ripper, filtering, search and Markdown export.
@@ -119,6 +124,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.24 (2026-12-08)
+
+- جميع النسخ: الأتمتة الذكية، قسم جديد في الشريط الجانبي ينفّذ عمليات متعددة الخطوات داخل كالي ضمن نطاق مصرّح به، مع وضعي المساعدة والإشراف، وخمسة مستويات للخطورة مع بوابات للموافقة، وثماني استراتيجيات أولية للقراءة فقط، واستراتيجيات مخصصة، ونتائج خالية من التكرار، وإيقاف الكل، والاستئناف، وسجل تدقيق يكشف أي تعديل.
+- جميع النسخ: بحث أسرع عن الملفات في النظام كاملاً، مع مطابقة أجزاء الأسماء والأسماء التي فيها أخطاء طفيفة.
 
 ### 0.1.0-beta.23 (2026-12-07)
 
