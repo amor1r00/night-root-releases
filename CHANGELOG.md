@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.25 (2026-12-08)
+
+- All editions: Smart automation second phase: run profiles (Fast, Balanced, Deep, Critical only), ZAP and nuclei steps, vulnerability findings with severity, confidence and status, comparison between runs, re-check of a single finding, and automatic run health controls.
+- All editions: strategy editor with ZAP and nuclei steps, per-step checks, confirmation patterns, and import and export.
+- All editions: reports (technical, executive, comparison, re-check) in HTML, Markdown or JSON, in Arabic or English.
+- All editions: optional AI assistant with the user's own API key (Anthropic Claude, OpenAI, Google Gemini or a compatible server); it never runs commands, and every step it proposes is checked against the scope and waits for approval.
+
 ## 0.1.0-beta.24 (2026-12-08)
 
 - All editions: Smart automation, a new sidebar section that runs multi-step operations inside Kali within an authorized scope, with Assist and Supervised modes, five risk levels with approval gates, eight read-only starter strategies, custom strategies, deduplicated findings, Stop all, resume, and a tamper-evident audit log.
@@ -124,6 +131,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.25 (2026-12-08)
+
+- جميع النسخ: المرحلة الثانية من الأتمتة الذكية: ملفات جاهزة للتشغيل (سريع، ومتوازن، وعميق، والحرجة فقط)، وخطوات ZAP وnuclei، ونتائج ثغرات بمستوى خطورة وثقة وحالة، ومقارنة بين التشغيلات، وإعادة فحص نتيجة واحدة، وضوابط تلقائية لصحة التشغيل.
+- جميع النسخ: محرر استراتيجيات بخطوات ZAP وnuclei، وفحوص لكل خطوة، وأنماط تأكيد، واستيراد وتصدير.
+- جميع النسخ: تقارير (فني، وملخص للإدارة، ومقارنة، وإعادة فحص) بصيغ HTML وMarkdown وJSON، بالعربية أو الإنجليزية.
+- جميع النسخ: مساعد ذكي اختياري بمفتاح API الخاص بالمستخدم (Anthropic Claude أو OpenAI أو Google Gemini أو خادم متوافق)، لا ينفّذ أي أمر، وتمر كل خطوة يقترحها بفحص النطاق وتنتظر الموافقة.
 
 ### 0.1.0-beta.24 (2026-12-08)
 
