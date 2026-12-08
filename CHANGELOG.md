@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.26 (2026-12-08)
+
+- All editions: built-in browser opened from a new box in the top bar, with a scope indicator, add-to-scope, and one-click tool commands for the current site; isolated from the application.
+- All editions: Terms of Use, License Agreement, Acceptable Use Policy and Privacy Policy shown and accepted before first use.
+- All editions: the terminal no longer repeats prompt lines when resized; clearer AI assistant errors with automatic retries.
+- Windows: reliable detection of WSL and automatic installation of missing requirements with progress, time remaining and a restart button that explains why; setup continues after the restart; the WSL welcome window no longer appears.
+
 ## 0.1.0-beta.25 (2026-12-08)
 
 - All editions: Smart automation second phase: run profiles (Fast, Balanced, Deep, Critical only), ZAP and nuclei steps, vulnerability findings with severity, confidence and status, comparison between runs, re-check of a single finding, and automatic run health controls.
@@ -131,6 +138,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.26 (2026-12-08)
+
+- جميع النسخ: متصفح مدمج يُفتح من مربع جديد في الشريط العلوي، مع مؤشر النطاق، وإضافة الموقع إلى النطاق، وأوامر الأدوات للموقع الحالي بنقرة واحدة، معزول عن التطبيق.
+- جميع النسخ: عرض شروط الاستخدام واتفاقية الترخيص وسياسة الاستخدام المقبول وسياسة الخصوصية وقبولها قبل الاستخدام الأول.
+- جميع النسخ: لم تعد الطرفية تكرر أسطر الموجّه عند تغيير حجمها، ورسائل أوضح للمساعد الذكي مع إعادة المحاولة تلقائياً.
+- نسخة ويندوز: كشف دقيق لوجود WSL، وتثبيت تلقائي للمتطلبات الناقصة مع شريط تقدم والوقت المتبقي وزر لإعادة التشغيل يوضّح السبب، ومتابعة الإعداد بعد إعادة التشغيل، وعدم ظهور نافذة الترحيب الخاصة بـ WSL.
 
 ### 0.1.0-beta.25 (2026-12-08)
 
