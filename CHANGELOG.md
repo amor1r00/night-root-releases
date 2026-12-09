@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.33 (2026-12-10)
+
+- All editions: open Nmap services in the organized output show potential exploits from Kali's own Exploit-DB and Metasploit data, ranked by how well the version matches, with actions to read the exploit, insert a safe check or insert the Metasploit command for review.
+- All editions: Smart automation has a new attack map that draws targets, services and findings as a live graph, highlights paths to critical or confirmed findings, and suggests the next steps for each service.
+- Windows: Kali Desktop in a tab no longer shows a notification daemon error at startup, and its services no longer change Kali's systemd user environment.
+
 ## 0.1.0-beta.32 (2026-12-09)
 
 - All editions: the keyboard language in the status bar updates as soon as the switch keys are released.
@@ -169,6 +175,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.33 (2026-12-10)
+
+- جميع النسخ: تعرض خدمات Nmap المفتوحة في المخرجات المرتبة الاستغلالات المحتملة من بيانات Exploit-DB وMetasploit الموجودة في كالي، مرتبة بحسب مدى مطابقة الإصدار، مع إجراءات لعرض الاستغلال أو إدراج فحص آمن أو إدراج أمر Metasploit للمراجعة.
+- جميع النسخ: أصبحت الأتمتة الذكية تتضمن خريطة هجوم جديدة ترسم الأهداف والخدمات والنتائج في مخطط حي، وتُبرز المسارات المؤدية إلى نتائج حرجة أو مؤكدة، وتقترح الخطوات التالية لكل خدمة.
+- نسخة ويندوز: لم يعد سطح مكتب كالي داخل التبويب يعرض خطأ خدمة الإشعارات عند بدء التشغيل، ولم تعد خدماته تغيّر بيئة systemd الخاصة بالمستخدم في كالي.
 
 ### 0.1.0-beta.32 (2026-12-09)
 
