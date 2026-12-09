@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.31 (2026-12-09)
+
+- All editions: Kali updates are installed inside the application with progress on both editions; Kali graphical application sessions no longer affect each other, and dialog-type applications open centred with dark title bars.
+- Windows: Kali Desktop in a tab shows its full desktop and no longer locks after idle time; Xfce settings applications open correctly; applications opened in a tab stay inside it; opening in a separate window works every time.
+- Kali Linux: installing updates asks for the sudo password, used for that update only and never stored; separate windows open exactly as from the Kali menu.
+
 ## 0.1.0-beta.30 (2026-12-09)
 
 - All editions: tool icons, Kali application icons and Kali's menu entries are kept in a cache on disk that refreshes itself when packages or the Kali user change, so they appear almost immediately on every start; the Kali applications menu opens in a fraction of a second; Settings > Diagnostics shows the cache size and a button to clear it.
@@ -158,6 +164,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.31 (2026-12-09)
+
+- جميع النسخ: تُثبَّت تحديثات كالي من داخل التطبيق مع عرض التقدم في النسختين، ولم تعد جلسات تطبيقات كالي الرسومية تؤثر في بعضها، وتُفتح مربعات الحوار في المنتصف بأشرطة عنوان داكنة.
+- نسخة ويندوز: يعرض سطح مكتب كالي داخل التبويب سطح المكتب كاملاً ولم يعد يُقفل بعد فترة من عدم الاستخدام، وتُفتح تطبيقات إعدادات Xfce بصورة صحيحة، وتبقى التطبيقات المفتوحة في تبويب داخله، ويعمل الفتح في نافذة منفصلة في كل مرة.
+- نسخة كالي لينكس: يطلب تثبيت التحديثات كلمة مرور sudo، وتُستخدم لذلك التحديث فقط ولا تُحفظ أبداً، وتُفتح النوافذ المنفصلة تماماً كما تُفتح من قائمة كالي.
 
 ### 0.1.0-beta.30 (2026-12-09)
 
