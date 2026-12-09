@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.28 (2026-12-09)
+
+- All editions: Kali's graphical applications open from a new menu in the top bar, either in a tab on a private virtual display inside Kali or in a separate window, with clipboard sharing and automatic cleanup of sessions; web links from the Kali menu open in the built-in browser.
+- Windows: the full Kali desktop (Xfce) can be opened in a tab, installed on first use; separate windows open reliably through WSLg.
+
 ## 0.1.0-beta.27 (2026-12-08)
 
 - All editions: the automation scope and its exclusions are managed in one table, with bulk paste, import from a text or CSV file, per-row validation and coverage, switching between in scope and excluded, a summary, and automatic removal of duplicates.
@@ -142,6 +147,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.28 (2026-12-09)
+
+- جميع النسخ: تُفتح تطبيقات كالي الرسومية من قائمة جديدة في الشريط العلوي، إما في تبويب على شاشة افتراضية خاصة داخل كالي أو في نافذة منفصلة، مع مشاركة الحافظة وإنهاء الجلسات تلقائياً، وتُفتح روابط الويب الموجودة في قائمة كالي في المتصفح المدمج.
+- نسخة ويندوز: يمكن فتح سطح مكتب كالي الكامل (Xfce) في تبويب، ويُثبَّت عند استخدامه أول مرة، وتُفتح النوافذ المنفصلة بثبات عبر WSLg.
 
 ### 0.1.0-beta.27 (2026-12-08)
 
