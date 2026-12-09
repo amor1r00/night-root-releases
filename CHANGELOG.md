@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.30 (2026-12-09)
+
+- All editions: tool icons, Kali application icons and Kali's menu entries are kept in a cache on disk that refreshes itself when packages or the Kali user change, so they appear almost immediately on every start; the Kali applications menu opens in a fraction of a second; Settings > Diagnostics shows the cache size and a button to clear it.
+- Windows: tool icons are looked up inside Kali in a single pass, about twenty times faster on first load.
+
 ## 0.1.0-beta.29 (2026-12-09)
 
 - All editions: the status bar shows the current keyboard language; a new Kali system section in Settings changes the Kali password and checks for Kali updates automatically every 12 hours, with a status bar notice when updates are available; Kali application icons load faster and system apps have their own section.
@@ -153,6 +158,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.30 (2026-12-09)
+
+- جميع النسخ: تُحفظ أيقونات الأدوات وأيقونات تطبيقات كالي وعناصر قوائم كالي في ذاكرة تخزين مؤقت على القرص تتحدث تلقائياً عند تغيّر الحزم أو مستخدم كالي، فتظهر فوراً تقريباً في كل تشغيل، وتُفتح قائمة تطبيقات كالي خلال جزء من الثانية، ويعرض قسم التشخيص في الإعدادات حجم ذاكرة التخزين المؤقت وزراً لمسحها.
+- نسخة ويندوز: يجري البحث عن أيقونات الأدوات داخل كالي دفعة واحدة، فصار التحميل الأول أسرع بنحو عشرين مرة.
 
 ### 0.1.0-beta.29 (2026-12-09)
 
