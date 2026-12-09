@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.32 (2026-12-09)
+
+- All editions: the keyboard language in the status bar updates as soon as the switch keys are released.
+- Windows: the keyboard language in the status bar shows the language of the input being typed into, including after switching while typing in the terminal.
+
 ## 0.1.0-beta.31 (2026-12-09)
 
 - All editions: Kali updates are installed inside the application with progress on both editions; Kali graphical application sessions no longer affect each other, and dialog-type applications open centred with dark title bars.
@@ -164,6 +169,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.32 (2026-12-09)
+
+- جميع النسخ: تتحدث لغة لوحة المفاتيح في شريط الحالة فور رفع مفاتيح التبديل.
+- نسخة ويندوز: تعرض لغة لوحة المفاتيح في شريط الحالة لغة حقل الإدخال الذي تجري الكتابة فيه، بما في ذلك بعد تبديل اللغة أثناء الكتابة في الطرفية.
 
 ### 0.1.0-beta.31 (2026-12-09)
 
