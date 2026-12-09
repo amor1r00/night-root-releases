@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.29 (2026-12-09)
+
+- All editions: the status bar shows the current keyboard language; a new Kali system section in Settings changes the Kali password and checks for Kali updates automatically every 12 hours, with a status bar notice when updates are available; Kali application icons load faster and system apps have their own section.
+- Windows: the Kali user can be renamed from Settings, and Kali updates are installed inside the application with progress.
+- Kali Linux: Kali updates are installed from the terminal with the update command inserted for review.
+
 ## 0.1.0-beta.28 (2026-12-09)
 
 - All editions: Kali's graphical applications open from a new menu in the top bar, either in a tab on a private virtual display inside Kali or in a separate window, with clipboard sharing and automatic cleanup of sessions; web links from the Kali menu open in the built-in browser.
@@ -147,6 +153,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.29 (2026-12-09)
+
+- جميع النسخ: يعرض شريط الحالة لغة لوحة المفاتيح الحالية، ويتيح قسم نظام كالي الجديد في الإعدادات تغيير كلمة مرور كالي والتحقق التلقائي من تحديثات كالي كل 12 ساعة، مع إشعار في شريط الحالة عند توفرها، وتُحمَّل أيقونات تطبيقات كالي بسرعة أكبر مع قسم مستقل لتطبيقات النظام.
+- نسخة ويندوز: يمكن تغيير اسم مستخدم كالي من الإعدادات، وتُثبَّت تحديثات كالي من داخل التطبيق مع عرض التقدم.
+- نسخة كالي لينكس: تُثبَّت تحديثات كالي من الطرفية بإدراج أمر التحديث للمراجعة.
 
 ### 0.1.0-beta.28 (2026-12-09)
 
