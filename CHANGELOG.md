@@ -4,6 +4,11 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.34 (2026-12-10)
+
+- All editions: new OWL ROOT identity, created by Team NIGHT ROOT: a new owl application icon, a new launch screen where a silent wing forms the name and the O letters of ROOT open as amber eyes, and a new OWL night theme, default for new installations.
+- All editions: the title bar shows OWL ROOT with living owl eyes that follow the mouse pointer, take a sharp look while it moves, and relax and blink when it rests.
+
 ## 0.1.0-beta.33 (2026-12-10)
 
 - All editions: open Nmap services in the organized output show potential exploits from Kali's own Exploit-DB and Metasploit data, ranked by how well the version matches, with actions to read the exploit, insert a safe check or insert the Metasploit command for review.
@@ -175,6 +180,11 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.34 (2026-12-10)
+
+- جميع النسخ: هوية جديدة باسم OWL ROOT من تطوير فريق NIGHT ROOT، تشمل أيقونة بومة جديدة للتطبيق، وشاشة تشغيل جديدة يشكّل فيها جناح صامت الاسم ويتحول حرفا O في ROOT إلى عينين كهرمانيتين، وثيم OWL ليلياً جديداً هو الافتراضي للتثبيتات الجديدة.
+- جميع النسخ: يعرض شريط العنوان اسم OWL ROOT بعينَي بومة حيتين تتبعان مؤشر الفأرة، وتأخذان نظرة حادة أثناء حركته، ثم تهدآن وترمشان عند توقفه.
 
 ### 0.1.0-beta.33 (2026-12-10)
 
