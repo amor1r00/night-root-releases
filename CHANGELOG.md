@@ -4,6 +4,10 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.35 (2026-12-10)
+
+- All editions: the application fills the whole window at every interface size, with no empty area below the status bar and nothing cut off at the bottom; dialogs and panels keep their intended size at every interface size.
+
 ## 0.1.0-beta.34 (2026-12-10)
 
 - All editions: new OWL ROOT identity, created by Team NIGHT ROOT: a new owl application icon, a new launch screen where a silent wing forms the name and the O letters of ROOT open as amber eyes, and a new OWL night theme, default for new installations.
@@ -180,6 +184,10 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.35 (2026-12-10)
+
+- جميع النسخ: أصبح التطبيق يملأ النافذة بالكامل عند أي حجم للواجهة، دون مساحة فارغة أسفل شريط الحالة ودون قص في الأسفل، وتحتفظ النوافذ واللوحات بحجمها المقصود عند أي حجم للواجهة.
 
 ### 0.1.0-beta.34 (2026-12-10)
 
