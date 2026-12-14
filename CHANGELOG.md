@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.37 (2026-12-14)
+
+- All editions: opening several terminal sessions in a row works reliably; the terminal bar buttons keep fixed positions.
+- All editions: pages in the built-in browser can be zoomed from inside the page with Ctrl and the mouse wheel or Ctrl with plus, minus and zero, from 25% to 500%.
+- All editions: the area of a hidden browser page no longer appears white while a dialog is open.
+
 ## 0.1.0-beta.36 (2026-12-14)
 
 - All editions: a new Home page with quick access to search, files, tools, favorites and settings.
@@ -193,6 +199,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.37 (2026-12-14)
+
+- جميع النسخ: أصبح فتح عدة جلسات طرفية متتالية يعمل بثبات، وأصبحت أزرار شريط الطرفية ثابتة في مواضعها.
+- جميع النسخ: أصبح بالإمكان تكبير صفحات المتصفح المدمج من داخل الصفحة باستخدام Ctrl مع عجلة الفأرة أو Ctrl مع علامة الزائد أو الناقص أو الصفر، من 25% إلى 500%.
+- جميع النسخ: لم تعد مساحة صفحة المتصفح المخفية تظهر باللون الأبيض أثناء فتح نافذة.
 
 ### 0.1.0-beta.36 (2026-12-14)
 
