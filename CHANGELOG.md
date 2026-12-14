@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.38 (2026-12-14)
+
+- All editions: a What's new page that brings together everything changed since the version last used, including after skipping several releases.
+- All editions: a fuller Home page with more destinations, recently used commands and notices that appear only when needed; recoverable drafts moved to the Files panel.
+- All editions: neutral tool icons and buttons, consistent colours and corners, and more readable secondary text in every theme.
+- All editions: the New command button stays on one line, and names in the Files panel read from left to right again.
+
 ## 0.1.0-beta.37 (2026-12-14)
 
 - All editions: opening several terminal sessions in a row works reliably; the terminal bar buttons keep fixed positions.
@@ -199,6 +206,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.38 (2026-12-14)
+
+- جميع النسخ: صفحة «ما الجديد» تجمع كل ما تغيّر منذ آخر إصدار مستخدم، حتى عند تخطي عدة إصدارات.
+- جميع النسخ: صفحة رئيسية أغنى بوجهات أكثر وآخر الأوامر المستخدمة وتنبيهات تظهر عند الحاجة فقط، وانتقلت المسودات القابلة للاستعادة إلى لوحة الملفات.
+- جميع النسخ: أيقونات وأزرار محايدة، وألوان وزوايا موحّدة، ونص ثانوي أوضح في جميع السمات.
+- جميع النسخ: يبقى زر «أمر جديد» في سطر واحد، وعادت الأسماء في لوحة الملفات تُعرض من اليسار إلى اليمين.
 
 ### 0.1.0-beta.37 (2026-12-14)
 
