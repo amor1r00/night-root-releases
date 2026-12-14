@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.39 (2026-12-14)
+
+- All editions: icon themes for the interface (tiles, gradients, glass and neon), with the single-color icons as the default; tool icons show their own colors again.
+- All editions: appearance options in Settings show a small picture of their result before they are chosen, and a sample follows the interface size slider.
+- All editions: the application opens at the size and position it was closed with.
+- All editions: a clearer button for inserting commands into the terminal, and the activity bar marks only the current place.
+
 ## 0.1.0-beta.38 (2026-12-14)
 
 - All editions: a What's new page that brings together everything changed since the version last used, including after skipping several releases.
@@ -206,6 +213,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.39 (2026-12-14)
+
+- جميع النسخ: سمات لأيقونات الواجهة (بلاطات وتدرّج وزجاج ونيون) مع بقاء الأيقونات أحادية اللون هي الخيار الافتراضي، وعادت أيقونات الأدوات تظهر بألوانها الأصلية.
+- جميع النسخ: تعرض خيارات المظهر في الإعدادات صورة مصغّرة لنتيجتها قبل اختيارها، ويتبع مثال توضيحي شريط حجم الواجهة.
+- جميع النسخ: يُفتح التطبيق بالحجم والمكان اللذين أُغلق بهما.
+- جميع النسخ: زر أوضح لإدراج الأوامر في الطرفية، ويُحدَّد المكان الحالي فقط في شريط الأنشطة.
 
 ### 0.1.0-beta.38 (2026-12-14)
 
