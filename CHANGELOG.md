@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.40 (2026-12-14)
+
+- All editions: the attack map can be zoomed, moved by dragging, fitted to view, resized and opened across the full window.
+- All editions: pressing insert repeatedly no longer pastes a waiting command twice; a terminal that cannot start shows the reason with a button to try again.
+- All editions: a Removal section in Settings.
+- Windows: a new Kali can be installed on a chosen drive, with the space checked before the download.
+- Windows: the application's own Kali and its data can be removed selectively; a Kali installed separately is never deleted.
+- Windows: a terminal session closed with exit is recognized instead of remaining open without responding.
+
 ## 0.1.0-beta.39 (2026-12-14)
 
 - All editions: icon themes for the interface (tiles, gradients, glass and neon), with the single-color icons as the default; tool icons show their own colors again.
@@ -213,6 +222,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.40 (2026-12-14)
+
+- جميع النسخ: أصبح بالإمكان تكبير خريطة الهجوم وتحريكها بالسحب وملاءمتها وتغيير ارتفاعها وفتحها بملء النافذة.
+- جميع النسخ: لم يعد الضغط المتكرر على زر الإدراج يلصق الأمر المنتظر مرتين، ويظهر سبب تعذّر تشغيل الطرفية مع زر لإعادة المحاولة.
+- جميع النسخ: قسم للإزالة في الإعدادات.
+- نسخة ويندوز: أصبح بالإمكان تثبيت بيئة كالي جديدة على قرص من اختيار المستخدم، مع فحص المساحة قبل التنزيل.
+- نسخة ويندوز: أصبح بالإمكان إزالة بيئة كالي الخاصة بالتطبيق وبياناته بصورة انتقائية، ولا تُحذف أي نسخة كالي مثبتة بصورة مستقلة.
+- نسخة ويندوز: أصبح التطبيق يتعرّف إلى جلسة الطرفية التي تُغلق بالأمر exit بدلاً من بقائها مفتوحة دون استجابة.
 
 ### 0.1.0-beta.39 (2026-12-14)
 
