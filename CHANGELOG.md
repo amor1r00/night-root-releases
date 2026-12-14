@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.36 (2026-12-14)
+
+- All editions: a new Home page with quick access to search, files, tools, favorites and settings.
+- All editions: safer file saving that detects changes made by other programs and offers to reload or overwrite; files with mixed line endings can now be edited.
+- All editions: optional draft recovery for unsaved text, a protected backup for favorites and customizations, and in-app confirmation dialogs that never block closing.
+- All editions: customizable keyboard shortcuts, Ctrl+S with an Arabic keyboard layout, and independent zoom for the editor, Academy, reports and browser pages.
+- All editions: a more accurate launch screen, more reliable terminal output and sessions, a safer file explorer, and the OWL ROOT name in the window title.
+- Windows: files inside Kali are saved within WSL to preserve ownership and permissions, and Diagnostics shows Kali storage details.
+
 ## 0.1.0-beta.35 (2026-12-10)
 
 - All editions: the application fills the whole window at every interface size, with no empty area below the status bar and nothing cut off at the bottom; dialogs and panels keep their intended size at every interface size.
@@ -184,6 +193,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.36 (2026-12-14)
+
+- جميع النسخ: صفحة رئيسية جديدة توفر وصولاً سريعاً إلى البحث والملفات والأدوات والمفضلة والإعدادات.
+- جميع النسخ: حفظ أكثر أماناً للملفات يكشف التغييرات التي تجريها برامج أخرى ويتيح إعادة التحميل أو الحفظ فوق الملف، مع إمكانية تعديل الملفات ذات نهايات الأسطر المختلطة.
+- جميع النسخ: استعادة اختيارية للنصوص غير المحفوظة، ونسخة احتياطية محمية للمفضلة والتخصيصات، ونوافذ تأكيد داخل التطبيق لا تمنع الإغلاق.
+- جميع النسخ: اختصارات لوحة مفاتيح قابلة للتخصيص، وعمل Ctrl+S مع لوحة المفاتيح العربية، وتكبير مستقل للمحرر والأكاديمية والتقارير وصفحات المتصفح.
+- جميع النسخ: شاشة إقلاع أدق، ومخرجات وجلسات طرفية أكثر موثوقية، ومستكشف ملفات أكثر أماناً، واسم OWL ROOT في عنوان النافذة.
+- ويندوز: يجري حفظ الملفات داخل كالي ضمن WSL للحفاظ على الملكية والأذونات، ويعرض قسم التشخيص تفاصيل تخزين كالي.
 
 ### 0.1.0-beta.35 (2026-12-10)
 
