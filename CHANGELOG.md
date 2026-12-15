@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.43 (2026-12-15)
+
+- All editions: deleting in the file panel moves items to Kali's Trash instead of removing them permanently.
+- All editions: the launch screen ends when the terminal, the tools and the saved data are ready.
+- Windows: Kali's desktop and file manager open in a tab, with copy, move, rename, drag and drop, and the Trash.
+- Windows: zip, 7z and tar archives can be viewed, extracted and created, including protected ones for extraction.
+
 ## 0.1.0-beta.42 (2026-12-15)
 
 - Kali Linux: the application window no longer opens empty at startup. Recommended for all Kali Linux users.
@@ -234,6 +241,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.43 (2026-12-15)
+
+- جميع النسخ: أصبح الحذف من لوحة الملفات ينقل العناصر إلى سلة مهملات كالي بدلاً من حذفها نهائياً.
+- جميع النسخ: أصبحت شاشة البدء تنتهي عند جاهزية الطرفية والأدوات والبيانات المحفوظة.
+- نسخة ويندوز: يُفتح سطح مكتب كالي ومدير ملفاتها في تبويب، مع النسخ والنقل وإعادة التسمية والسحب والإفلات وسلة المهملات.
+- نسخة ويندوز: يمكن عرض أرشيفات zip و7z وtar وفكها وإنشاؤها، وتشمل إمكانية الفك الأرشيفات المحمية بكلمة مرور.
 
 ### 0.1.0-beta.42 (2026-12-15)
 
