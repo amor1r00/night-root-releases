@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.44 (2026-12-15)
+
+- All editions: recipes can be exported to a file and imported, with every command shown before it is added.
+- All editions: recipes can be searched and copied, and their steps reordered.
+- All editions: a command that contains a line break no longer runs by itself when inserted into the terminal.
+- Windows: file icons on Kali's desktop are kept between sessions and appear together with the items.
+
 ## 0.1.0-beta.43 (2026-12-15)
 
 - All editions: deleting in the file panel moves items to Kali's Trash instead of removing them permanently.
@@ -241,6 +248,13 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.44 (2026-12-15)
+
+- جميع النسخ: يمكن تصدير الوصفات إلى ملف واستيرادها، مع عرض جميع الأوامر قبل إضافتها.
+- جميع النسخ: يمكن البحث في الوصفات ونسخها وإعادة ترتيب خطواتها.
+- جميع النسخ: لم يعد الأمر الذي يحتوي على سطر جديد يعمل تلقائياً عند إدراجه في الطرفية.
+- نسخة ويندوز: أصبحت أيقونات الملفات في سطح مكتب كالي تُحفظ بين الجلسات وتظهر مع العناصر مباشرة.
 
 ### 0.1.0-beta.43 (2026-12-15)
 
