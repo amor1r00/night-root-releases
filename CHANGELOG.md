@@ -4,6 +4,19 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.48 (2026-12-15)
+
+- All editions: smart automation can route web scans through a proxy you add in Settings, under Network, and test it.
+- All editions: when a target blocks the scan, the automation can slow down, pause and ask, or switch to the next proxy and continue.
+- All editions: an OpenVPN config from your own provider can be imported and connected in Settings, under Network.
+- All editions: the terminal has a search box (Ctrl+Shift+F), and each terminal font is shown in its own font in Settings.
+
+## 0.1.0-beta.47 (2026-12-15)
+
+- All editions: the terminal has a right-click menu, eight of Kali's own colour schemes, a font choice including Fira Code, and a cursor shape.
+- Windows: pasted lines now appear together and wait for Enter instead of each running by itself. Recommended for all Windows users.
+- Windows: Ctrl+L clears the screen when the keyboard is set to Arabic.
+
 ## 0.1.0-beta.46 (2026-12-15)
 
 - All editions: the Kali updates notice goes away after updating, and leaves out packages Kali is holding back.
@@ -262,6 +275,19 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.48 (2026-12-15)
+
+- جميع النسخ: يمكن للأتمتة الذكية توجيه فحوص الويب عبر وسيط (بروكسي) تضيفه في الإعدادات ضمن قسم الشبكة، واختباره.
+- جميع النسخ: عند حظر الهدف للفحص، يمكن للأتمتة أن تتمهّل، أو تتوقف وتسألك، أو تنتقل إلى الوسيط التالي وتتابع.
+- جميع النسخ: يمكن استيراد ملف إعداد OpenVPN من مزوّدك والاتصال من الإعدادات ضمن قسم الشبكة.
+- جميع النسخ: للطرفية مربع بحث (Ctrl+Shift+F)، وأصبح كل خط طرفية يُعرض بخطه في الإعدادات.
+
+### 0.1.0-beta.47 (2026-12-15)
+
+- جميع النسخ: للطرفية قائمة بالنقر بالزر الأيمن، وثماني مجموعات ألوان من كالي، واختيار خط ومنه Fira Code، وشكل للمؤشر.
+- نسخة ويندوز: أصبحت الأسطر الملصقة تظهر معاً وتنتظر Enter بدل أن يُنفَّذ كل سطر وحده. يُنصح به لجميع مستخدمي ويندوز.
+- نسخة ويندوز: يمسح الاختصار Ctrl+L الشاشة عندما تكون لوحة المفاتيح عربية.
 
 ### 0.1.0-beta.46 (2026-12-15)
 
