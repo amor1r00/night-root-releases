@@ -4,6 +4,14 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.45 (2026-12-15)
+
+- All editions: each AI provider has its own API key. Enter a key saved in an earlier release again in Settings.
+- All editions: saving over a file changed by another program is checked again at the moment of writing.
+- All editions: importing and exporting recipes refuses choices that would lose or overwrite a recipe by mistake.
+- Kali Linux: API keys are kept in memory only, until the application is closed.
+- Windows: emptying the Trash requires a new confirmation when its contents have changed.
+
 ## 0.1.0-beta.44 (2026-12-15)
 
 - All editions: recipes can be exported to a file and imported, with every command shown before it is added.
@@ -248,6 +256,14 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.45 (2026-12-15)
+
+- جميع النسخ: أصبح لكل مزوّد ذكاء اصطناعي مفتاح API مستقل. أدخل من جديد في الإعدادات المفتاح المحفوظ من إصدار سابق.
+- جميع النسخ: يُفحص الملف الذي عدّله برنامج آخر مجدداً لحظة الكتابة فوقه.
+- جميع النسخ: يرفض استيراد الوصفات وتصديرها الاختيارات التي تؤدي إلى فقدان وصفة أو استبدالها بالخطأ.
+- كالي لينكس: تُحفظ مفاتيح API في الذاكرة فقط حتى إغلاق التطبيق.
+- ويندوز: يتطلب تفريغ سلة المهملات تأكيداً جديداً إذا تغيّرت محتوياتها.
 
 ### 0.1.0-beta.44 (2026-12-15)
 
