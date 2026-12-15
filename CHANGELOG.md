@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.46 (2026-12-15)
+
+- All editions: the Kali updates notice goes away after updating, and leaves out packages Kali is holding back.
+- All editions: the list of new features on Home can be shown again after it is hidden.
+- Windows: the files desktop reports when Kali's icon package is missing, and the suggested command installs it.
+
 ## 0.1.0-beta.45 (2026-12-15)
 
 - All editions: each AI provider has its own API key. Enter a key saved in an earlier release again in Settings.
@@ -256,6 +262,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.46 (2026-12-15)
+
+- جميع النسخ: يختفي تنبيه تحديثات كالي بعد التحديث، ولا يحسب الحزم التي يؤجلها كالي.
+- جميع النسخ: يمكن إظهار قائمة الميزات الجديدة في الرئيسية بعد إخفائها.
+- نسخة ويندوز: ينبّه سطح مكتب الملفات عند نقص حزمة أيقونات كالي، ويثبّتها الأمر المقترح.
 
 ### 0.1.0-beta.45 (2026-12-15)
 
