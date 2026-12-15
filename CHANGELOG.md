@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.41 (2026-12-15)
+
+- All editions: a space at the edge of the terminal is kept in the organized output, so the words around it no longer run together.
+- Windows 10: lines longer than the terminal's width are copied as one line and appear complete in the organized output.
+- Windows: Ctrl with the mouse wheel zooms the report preview in Smart automation.
+
 ## 0.1.0-beta.40 (2026-12-14)
 
 - All editions: the attack map can be zoomed, moved by dragging, fitted to view, resized and opened across the full window.
@@ -222,6 +228,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.41 (2026-12-15)
+
+- جميع النسخ: أصبحت المسافة الواقعة عند حافة الطرفية تُحفظ في المخرجات المنظمة، فلا تلتصق الكلمات على جانبيها.
+- ويندوز 10: أصبحت الأسطر الأطول من عرض الطرفية تُنسخ سطراً واحداً وتظهر كاملة في المخرجات المنظمة.
+- نسخة ويندوز: أصبح Ctrl مع عجلة الفأرة يكبّر معاينة التقرير في الأتمتة الذكية.
 
 ### 0.1.0-beta.40 (2026-12-14)
 
