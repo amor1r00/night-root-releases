@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.42 (2026-12-15)
+
+- Kali Linux: the application window no longer opens empty at startup. Recommended for all Kali Linux users.
+- Kali Linux: graphical applications open directly on the desktop, without requesting additional display components.
+- Windows: the component that displays graphical applications is loaded only when one is opened.
+
 ## 0.1.0-beta.41 (2026-12-15)
 
 - All editions: a space at the edge of the terminal is kept in the organized output, so the words around it no longer run together.
@@ -228,6 +234,12 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.42 (2026-12-15)
+
+- نسخة كالي لينكس: لم تعد نافذة التطبيق تُفتح فارغة عند بدء التشغيل. ويُوصى بهذا الإصدار لجميع مستخدمي نسخة كالي لينكس.
+- نسخة كالي لينكس: أصبحت التطبيقات الرسومية تُفتح مباشرة على سطح المكتب دون طلب تثبيت مكونات عرض إضافية.
+- نسخة ويندوز: لا يُحمَّل مكوّن عرض التطبيقات الرسومية إلا عند فتح أحدها.
 
 ### 0.1.0-beta.41 (2026-12-15)
 
