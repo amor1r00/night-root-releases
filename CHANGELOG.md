@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.49 (2026-12-16)
+
+- All editions: a new launch screen writes the Night Root signature by hand before the owl intro. Any key or click skips both.
+- All editions: smart automation has new built-in strategies for subdomain discovery, web crawling, NFS and SNMP, and four new recipes follow professional methods.
+- All editions: subfinder, katana and dnsx are added to the tool library.
+- All editions: pasting several lines asks for review when the terminal cannot protect the paste, and the terminal search keeps its place while output arrives.
+- All editions: preferences and recreated files are saved more safely, and the application starts faster.
+- Windows: Ctrl+L clears the screen again with an Arabic keyboard layout.
+
 ## 0.1.0-beta.48 (2026-12-15)
 
 - All editions: smart automation can route web scans through a proxy you add in Settings, under Network, and test it.
@@ -275,6 +284,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.49 (2026-12-16)
+
+- جميع النسخ: شاشة افتتاح جديدة تكتب توقيع Night Root بخط اليد قبل مقدمة البومة، ويتخطاهما أي مفتاح أو نقرة.
+- جميع النسخ: للأتمتة الذكية استراتيجيات مدمجة جديدة لاكتشاف النطاقات الفرعية وزحف الويب وNFS وSNMP، وأربع وصفات جديدة تتبع منهجيات المحترفين.
+- جميع النسخ: أُضيفت أدوات subfinder وkatana وdnsx إلى مكتبة الأدوات.
+- جميع النسخ: يطلب لصق عدة أسطر مراجعتها عندما لا تستطيع الطرفية حماية اللصق، ويحافظ البحث في الطرفية على موضعه أثناء وصول المخرجات.
+- جميع النسخ: تُحفظ التفضيلات والملفات المعاد إنشاؤها بأمان أكبر، ويبدأ التطبيق أسرع.
+- ويندوز: عاد الاختصار Ctrl+L يمسح الشاشة مع لوحة مفاتيح عربية.
 
 ### 0.1.0-beta.48 (2026-12-15)
 
