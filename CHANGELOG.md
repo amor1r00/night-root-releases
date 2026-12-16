@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.51 (2026-12-16)
+
+- All editions: a terminal can be split to the right or below as many times as the space allows, with dividers you can drag.
+- All editions: terminals, their layout and the open pages return at launch. No command is run again, and web pages load only when you ask.
+- All editions: closing a terminal in which a program is running asks first and names the program.
+- All editions: Reopen closed tab, in the File menu, brings back the last pages you closed.
+- Windows: closing a terminal right after opening it, or a command that prints without stopping, no longer makes the application stop responding. Recommended for all Windows users.
+- Windows: lines printed while the terminal is being resized are no longer lost from the screen.
+
 ## 0.1.0-beta.50 (2026-12-16)
 
 - All editions: the title bar has File, Edit, View, Terminal, Tools and Help menus with shortcuts. F10 opens them, and an unavailable item says why.
@@ -292,6 +301,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.51 (2026-12-16)
+
+- جميع النسخ: يمكن تقسيم الطرفية إلى اليمين أو إلى الأسفل بقدر ما تسمح المساحة، مع فواصل يمكن سحبها.
+- جميع النسخ: تعود الطرفيات وتقسيمها والصفحات المفتوحة عند تشغيل التطبيق. لا يُعاد تشغيل أي أمر، ولا تُحمّل صفحات الويب إلا بطلبك.
+- جميع النسخ: يسأل التطبيق قبل إغلاق طرفية يعمل فيها برنامج، ويذكر اسمه.
+- جميع النسخ: يعيد الأمر "إعادة فتح التبويب المغلق" في قائمة ملف آخر الصفحات التي أغلقتها.
+- ويندوز: لم يعد إغلاق الطرفية فور فتحها، أو أمر يطبع دون توقف، يوقف استجابة التطبيق. ننصح جميع مستخدمي ويندوز بالتحديث.
+- ويندوز: لم تعد الأسطر التي تُطبع أثناء تغيير حجم الطرفية تضيع من الشاشة.
 
 ### 0.1.0-beta.50 (2026-12-16)
 
