@@ -4,6 +4,14 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.50 (2026-12-16)
+
+- All editions: the title bar has File, Edit, View, Terminal, Tools and Help menus with shortcuts. F10 opens them, and an unavailable item says why.
+- All editions: the search finds the application's own actions besides tool commands.
+- All editions: About OWL ROOT, in the Help menu, shows the version, the edition and the team's Instagram account.
+- All editions: a new transition between the two launch screens, and a turquoise pen light.
+- All editions: shortcuts you customized are kept when an update adds a new one.
+
 ## 0.1.0-beta.49 (2026-12-16)
 
 - All editions: a new launch screen writes the Night Root signature by hand before the owl intro. Any key or click skips both.
@@ -284,6 +292,14 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.50 (2026-12-16)
+
+- كل النسخ: في شريط العنوان قوائم ملف وتحرير وعرض والطرفية والأدوات ومساعدة مع اختصاراتها. يفتحها المفتاح F10، ويذكر العنصر غير المتاح السبب.
+- كل النسخ: يجد البحث إجراءات التطبيق إلى جانب أوامر الأدوات.
+- كل النسخ: تعرض صفحة "حول OWL ROOT" في قائمة مساعدة الإصدار والنسخة وحساب الفريق على إنستغرام.
+- كل النسخ: انتقال جديد بين شاشتي الافتتاح، وضوء قلم فيروزي.
+- كل النسخ: تبقى الاختصارات التي خصصتها عندما يضيف التحديث اختصاراً جديداً.
 
 ### 0.1.0-beta.49 (2026-12-16)
 
