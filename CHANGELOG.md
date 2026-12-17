@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.52 (2026-12-17)
+
+- All editions: AI applications such as Codex, OpenCode, Antigravity and Claude can work through OWL ROOT over the Model Context Protocol (MCP). Pair one in Settings, under MCP. It is off until you turn it on.
+- All editions: each paired application has its own permissions: Read only, Ask first or Full control, with every group adjustable.
+- All editions: a paired application can run commands inside Kali in a terminal of its own that you can watch and stop, and read the results. Only you can type a password.
+- All editions: depending on its permissions, it can also use the library, menus, terminals, built-in browser, smart automation and files.
+- All editions: sudo, password guessing, targets outside the scope, starting a scan and secret files are always asked about. No network port is opened.
+- Windows: the AI application has to be installed on Windows. Applications installed inside Kali are not supported in this edition yet.
+
 ## 0.1.0-beta.51 (2026-12-16)
 
 - All editions: a terminal can be split to the right or below as many times as the space allows, with dividers you can drag.
@@ -301,6 +310,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.52 (2026-12-17)
+
+- جميع النسخ: تستطيع تطبيقات الذكاء الاصطناعي مثل Codex وOpenCode وAntigravity وClaude العمل من خلال OWL ROOT عبر بروتوكول MCP. اربط التطبيق من الإعدادات، في قسم MCP. وتبقى الميزة متوقفة حتى تفعّلها.
+- جميع النسخ: لكل تطبيق مربوط صلاحياته: قراءة فقط أو اسأل أولاً أو تحكم كامل، مع إمكان ضبط كل مجموعة.
+- جميع النسخ: يستطيع التطبيق المربوط تشغيل الأوامر داخل كالي في طرفية خاصة تراها ويمكنك إيقافها، وقراءة النتائج. ولا يكتب كلمة المرور أحد سواك.
+- جميع النسخ: يستطيع أيضاً، بحسب صلاحياته، استعمال المكتبة والقوائم والطرفيات والمتصفح الداخلي والأتمتة الذكية والملفات.
+- جميع النسخ: يبقى السؤال دائماً لأوامر sudo وتخمين كلمات المرور والأهداف خارج النطاق وبدء الفحص والملفات السرية. ولا يُفتح أي منفذ على الشبكة.
+- ويندوز: يجب أن يكون تطبيق الذكاء الاصطناعي مثبتاً على ويندوز. لا تُدعم في هذه النسخة التطبيقات المثبتة داخل كالي بعد.
 
 ### 0.1.0-beta.51 (2026-12-16)
 
