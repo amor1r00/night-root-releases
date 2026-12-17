@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.53 (2026-12-17)
+
+- All editions: passwords, tokens and keys written in commands are hidden before they are saved in the audit log.
+- All editions: the status bar says when the audit log cannot be written, and nothing is done for AI applications until it works again.
+- All editions: undoing an AI application's change no longer leaves a tool without its section or a command without its tool.
+- All editions: web pages from the last session load only when you choose them, and the active page is kept with more than 30 pages open.
+- All editions: a terminal pane added while its tab is being closed is checked for a running program too.
+- Kali Linux: saving the profile no longer fails occasionally when another program is being started.
+
 ## 0.1.0-beta.52 (2026-12-17)
 
 - All editions: AI applications such as Codex, OpenCode, Antigravity and Claude can work through OWL ROOT over the Model Context Protocol (MCP). Pair one in Settings, under MCP. It is off until you turn it on.
@@ -310,6 +319,15 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.53 (2026-12-17)
+
+- جميع النسخ: تُخفى كلمات المرور والرموز والمفاتيح المكتوبة في الأوامر قبل حفظها في سجل التدقيق.
+- جميع النسخ: يظهر في شريط الحالة تعذّر الحفظ في سجل التدقيق، ولا يُنفَّذ شيء لتطبيقات الذكاء الاصطناعي حتى يعود السجل.
+- جميع النسخ: لم يعد التراجع عن تغيير أجراه تطبيق ذكاء اصطناعي يترك أداة دون مسارها أو أمراً دون أداته.
+- جميع النسخ: لا تُحمّل صفحات الويب من الجلسة الأخيرة إلا إذا اخترتها، وتبقى الصفحة النشطة محفوظة عند فتح أكثر من 30 صفحة.
+- جميع النسخ: يُفحص أيضاً جزء الطرفية الذي يُضاف أثناء إغلاق تبويبه، للتأكد من عدم وجود برنامج يعمل فيه.
+- كالي لينكس: لم يعد حفظ ملف المستخدم يفشل أحياناً عند تشغيل برنامج آخر.
 
 ### 0.1.0-beta.52 (2026-12-17)
 
