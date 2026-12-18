@@ -4,15 +4,15 @@
   "platforms": {
     "linux-x86_64-deb": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbE1rU29vVFdCY2lRTVk5djZ5NHgxbmltVk92ek5OdjB4MEVBbWtzWktsSmZjS3dEQzFKYXloRUtRV3hYb09OUitzeVlGcitUOTVvbzQwNkhPY2o0U1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIzOTI3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjU1X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4wLWJldGEuNTUKZTViZGFoV1d4QTBNUDhQUTJtblVLL21kSnBGdjBtSlh3ZjdtTTBZK0NnQ3B5SXF2Yk1VdExaUWIvNnlUMFJWRzdaM2hjdE9qVC94WnFGaDRjczdnQmc9PQo=",
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/untagged-4d76e772ce240846dd78/night-root_0.1.0-beta.55_amd64.deb"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.55/night-root_0.1.0-beta.55_amd64.deb"
     },
     "linux-x86_64-appimage": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEVvSTZYM3NOb3VxZjMxVVdDZS9FSGhNblVUNU1rYitkQWJMTHoxYU56YnUxaXNMam01Sk1ESWQ4ZG9aSy9KOSthaS9sbTRPQUN5NURlMnZ2aW5ObWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIzOTI3CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjU1X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAtYmV0YS41NQpOcUpXYlV4c0ZON2w1RUhFZmkxbUFLTDN4NGxuM3dmMWwrK1J2cWE1NWpIZjBZVEs5YnRJVDdwMDNSdmQ3SXVaQmFIckFxTGhrcVV4S1dNZzVBSENCQT09Cg==",
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/untagged-4d76e772ce240846dd78/night-root_0.1.0-beta.55_amd64.AppImage"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.55/night-root_0.1.0-beta.55_amd64.AppImage"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTExOVTJhYUtQbEtlN3paaGNxbU9keTFaS3JZMndTUk9sVmdqT1VoZnVFTitDd0w3eHNBeFViRmlVV285Y1k1MVZjaHZlYm13V0VKL21qNC8zV3FqM1d6SkJ6T2JqcGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI0MDc2CWZpbGU6bmlnaHQtcm9vdF8wLjEuMC1iZXRhLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1iZXRhLjU1CmRmK0g2OXlLU29qOThXY2RwMGNGNVRpQmVzdURsd244MG1KYW85SGs5V3hoT0ovRnV2TTUzb3ZaaG9BNWNXUVNMZks3eXpGcTRPSkhuWk5zWWRIMkFRPT0K",
-      "url": "https://github.com/amor1r00/night-root-releases/releases/download/untagged-4d76e772ce240846dd78/night-root_0.1.0-beta.55_x64-setup.exe"
+      "url": "https://github.com/amor1r00/night-root-releases/releases/download/v0.1.0-beta.55/night-root_0.1.0-beta.55_x64-setup.exe"
     }
   },
   "notes": "OWL ROOT 0.1.0-beta.55\n\nWindows\n\n- Fixes a blank window after updating to beta.54. If the app cannot open, close it and run the beta.55 installer over the current installation. Keep your app data.\n\nKali Linux and Windows\n\n- Rebuilds bundled interface files from scratch and retains the session and audit log fixes from beta.54.\n\n---\n\nOWL ROOT الإصدار 0.1.0-beta.55\n\nنسخة ويندوز\n\n- يعالج ظهور شاشة سوداء بعد تحديث beta.54. إذا تعذّر فتح التطبيق، أغلقه وشغّل مثبّت beta.55 فوق النسخة الحالية مع الاحتفاظ ببياناتك.\n\nنسخة كالي لينكس ونسخة ويندوز\n\n- أُعيد بناء ملفات الواجهة المضمّنة من الصفر مع الحفاظ على إصلاحات الجلسة وسجل التدقيق في beta.54.\n"
