@@ -4,6 +4,28 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.59 (2026-12-22)
+
+- Windows: OWL ROOT installs in Program Files for every account on the computer. Installing and updating ask for administrator approval.
+- Windows: updating from beta.55 moves the installation automatically. Data, sessions and WSL distributions stay in place, and the Start menu and desktop shortcuts are created again.
+- Windows: the installer offers English and Arabic, and administrators can manage updates through a Windows policy.
+- Windows: Settings, under MCP, shows the new program path to enter in paired AI applications.
+- All editions: content packs add tools, commands, recipes and themes from one publisher. Install a .owlpack file in Settings, under Extensions, after a preview that lists every command. No command runs by itself.
+- All editions: packs can be switched off or removed at any time. Tools and recipes show the pack they come from, and Copy to my tools makes an editable copy.
+- All editions: eight bundled themes and personal themes in a themes.json file. Safe mode pauses packs and extra themes and keeps your choices.
+- All editions: after three incomplete launches within ten minutes, the next launch skips the saved session and keeps it for later.
+
+## 0.1.0-beta.55 (2026-12-18)
+
+- Windows: fixes a blank window after updating to beta.54. If the application does not open, run the beta.55 installer over the current installation. Your data is kept.
+
+## 0.1.0-beta.54 (2026-12-17)
+
+- All editions: the JSON library was updated to close a flaw where a deeply nested message from a paired AI application could stop the application. Updating is recommended.
+- All editions: checking the audit log tells apart an intact log, a changed one and one that cannot be read.
+- All editions: when the last session cannot be saved, the status bar says so and the application keeps trying.
+- All editions: reopening the last session checks each file without reading it, so starting up is lighter.
+
 ## 0.1.0-beta.53 (2026-12-17)
 
 - All editions: passwords, tokens and keys written in commands are hidden before they are saved in the audit log.
@@ -319,6 +341,28 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 [English](#changelog) | العربية
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.59 (2026-12-22)
+
+- ويندوز: يُثبَّت OWL ROOT في مجلد Program Files لجميع حسابات الجهاز، ويطلب التثبيت والتحديث موافقة المدير.
+- ويندوز: ينقل التحديث من beta.55 النسخة المثبتة تلقائياً مع الاحتفاظ بالبيانات والجلسات وتوزيعات WSL، وتُنشأ اختصارات قائمة ابدأ وسطح المكتب من جديد.
+- ويندوز: يتيح المثبّت العربية والإنجليزية، ويستطيع المسؤولون إدارة التحديثات عبر سياسة ويندوز.
+- ويندوز: تعرض الإعدادات في قسم MCP المسار الجديد للبرنامج لإدخاله في تطبيقات الذكاء الاصطناعي المقترنة.
+- جميع النسخ: تضيف حزم المحتوى أدوات وأوامر ووصفات ومظاهر من ناشر واحد. ثبّت ملف ‎.owlpack‎ من الإعدادات في قسم الإضافات بعد معاينة تعرض كل أمر، ولا يُشغَّل أي أمر بنفسه.
+- جميع النسخ: يمكن إيقاف الحزمة أو إزالتها في أي وقت. تبيّن الأدوات والوصفات الحزمة التي جاءت منها، ويُنشئ زر «نسخ إلى أدواتي» نسخة قابلة للتعديل.
+- جميع النسخ: ثمانية مظاهر مضمّنة، ومظاهر شخصية في ملف themes.json. ويوقف الوضع الآمن الحزم والمظاهر الإضافية مع الاحتفاظ باختياراتك.
+- جميع النسخ: بعد ثلاث محاولات تشغيل غير مكتملة خلال عشر دقائق، يتخطى التشغيل التالي الجلسة المحفوظة ويحتفظ بها لوقت لاحق.
+
+### 0.1.0-beta.55 (2026-12-18)
+
+- ويندوز: يعالج ظهور نافذة فارغة بعد التحديث إلى beta.54. إذا لم يُفتح التطبيق فشغّل مثبّت beta.55 فوق النسخة الحالية، وتبقى بياناتك محفوظة.
+
+### 0.1.0-beta.54 (2026-12-17)
+
+- جميع النسخ: حُدّثت مكتبة JSON لسدّ خلل قد تُوقف فيه رسالةٌ متداخلة بعمق من تطبيق ذكاء اصطناعي مقترن التطبيقَ. ننصح بالتحديث.
+- جميع النسخ: يميّز التحقق من سجل التدقيق بين سجل سليم وسجل مُعدَّل وسجل تعذّرت قراءته.
+- جميع النسخ: عند تعذّر حفظ الجلسة الأخيرة يظهر ذلك في شريط الحالة ويواصل التطبيق المحاولة.
+- جميع النسخ: تتحقق إعادة فتح الجلسة الأخيرة من كل ملف دون قراءته، فيصبح الإقلاع أخف.
 
 ### 0.1.0-beta.53 (2026-12-17)
 
