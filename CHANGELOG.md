@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.62 (2026-12-22)
+
+- All editions: 52 tools were added to the command library, which now holds 112 tools and 540 explained commands. Four new groups: Forensics, Reverse engineering, Crypto & stego, and Binary exploitation.
+- All editions: tools that are not in Kali's package repository, such as zsteg and Volatility 3, offer the right install command, through gem or pipx.
+- Windows: large tools, such as Ghidra, JADX and httpx, are left out of the first setup and install on demand.
+
 ## 0.1.0-beta.61 (2026-12-22)
 
 - All editions: long terminal output no longer disappears. The terminal shows the last 50,000 lines, and older lines stay in a full record with search and saving to a file.
@@ -364,6 +370,12 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.62 (2026-12-22)
+
+- جميع النسخ: أُضيفت 52 أداة إلى مكتبة الأوامر، فصارت 112 أداة و540 أمراً مشروحاً. أربع مجموعات جديدة: التحليل الجنائي، والهندسة العكسية، والتشفير والإخفاء، واستغلال الثنائيات.
+- جميع النسخ: تعرض الأدوات غير الموجودة في مستودع حزم كالي، مثل zsteg وVolatility 3، أمر التثبيت المناسب عبر gem أو pipx.
+- نسخة ويندوز: تُترك الأدوات الكبيرة، مثل Ghidra وJADX وhttpx، خارج الإعداد الأول، وتُثبَّت عند الطلب.
 
 ### 0.1.0-beta.61 (2026-12-22)
 

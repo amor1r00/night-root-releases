@@ -30,7 +30,7 @@ The application is in beta. It was called NIGHT ROOT in its first versions, and 
 ## Features
 
 - Terminal: a real Kali shell with tabs and split panes. Organized output turns results from tools such as Nmap, Gobuster and Hydra into cards, and exports them as a report.
-- Command library: 60 tools and 409 commands with explanations in English and Arabic, a command builder, and an explainer for any command you paste.
+- Command library: 112 tools and 540 commands with explanations in English and Arabic, a command builder, and an explainer for any command you paste.
 - Learning: a page for every tool with examples and common mistakes, and ready-made recipes for common tasks.
 - Smart automation: strategies that run only inside the scope you define. The scope is checked before every step, intrusive steps ask first, and an audit log records each decision.
 - AI, optional: an assistant that uses your own provider key, and a connection for AI applications on your computer through MCP. Both are off until you set them up.
