@@ -4,6 +4,19 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.60 (2026-12-22)
+
+- All editions: smart automation leaves excluded addresses out of the first network sweep. In earlier versions, a sweep of a range also reached the excluded addresses inside it. Updating is recommended.
+- All editions: the scope is checked again right before every automation step, Stop also covers a step that is still being prepared, and very high nmap rates are refused.
+- All editions: the pack store, in Settings under Extensions, lists packs reviewed by the OWL ROOT team. The first two are Web configuration check and Active Directory recon, both marked Beta.
+- All editions: your own tools and recipes can be exported as a pack, and a paired AI application can propose one, which is installed only with your approval.
+- All editions: proxy passwords are kept in the Windows Credential Manager, or on Kali in a file only your account can read, and no longer appear in commands on screen, in requests to AI providers or in answers to paired AI applications.
+- All editions: imported VPN files may contain only options known to be safe.
+- All editions: one set of text sizes, Arabic text never smaller than 12, and readable contrast in all bundled themes.
+- All editions: the privacy policy covers the pack store, so the application asks you to accept it again.
+- Kali Linux: AI provider keys stay saved after the application closes.
+- Windows: setting up WSL no longer runs a script from the temporary folder.
+
 ## 0.1.0-beta.59 (2026-12-22)
 
 - Windows: OWL ROOT installs in Program Files for every account on the computer. Installing and updating ask for administrator approval.
@@ -342,7 +355,20 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 
 أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
 
-### 0.1.0-beta.59 (2026-12-22)
+### 0.1.0-beta.60 (2026-12-22)
+
+- جميع النسخ: تترك الأتمتة الذكية العناوين المستثناة خارج المسح الأول للشبكة. في الإصدارات السابقة كان مسح المدى يصل أيضاً إلى العناوين المستثناة داخله، لذلك يُنصح بالتحديث.
+- جميع النسخ: يُفحص النطاق من جديد قبل كل خطوة أتمتة مباشرة، ويشمل الإيقاف الخطوة التي ما زالت قيد التجهيز، وتُرفض معدلات nmap العالية جداً.
+- جميع النسخ: يعرض متجر الحزم، في الإعدادات ثم الإضافات، حزماً راجعها فريق OWL ROOT. أول حزمتين هما فحص إعدادات الويب واستطلاع Active Directory، وكلتاهما بدرجة تجريبية.
+- جميع النسخ: يمكن تصدير أدواتك ووصفاتك الخاصة كحزمة، ويستطيع تطبيق ذكاء اصطناعي مقترن أن يقترح حزمة لا تُثبَّت إلا بموافقتك.
+- جميع النسخ: تُحفظ كلمات مرور الوسطاء في مخزن أسرار ويندوز، أو في ملف لا يقرؤه غير حسابك على كالي، ولم تعد تظهر في الأوامر على الشاشة ولا في الطلبات المرسلة إلى مزوّدي الذكاء الاصطناعي ولا في الردود على التطبيقات المقترنة.
+- جميع النسخ: لا تُقبل في ملفات VPN المستوردة إلا خيارات معروفة بأمانها.
+- جميع النسخ: مجموعة واحدة لأحجام النصوص، ولا يقل حجم النص العربي عن 12، وتباين مقروء في كل المظاهر المضمّنة.
+- جميع النسخ: تشمل سياسة الخصوصية متجر الحزم، لذلك يطلب التطبيق قبولها من جديد.
+- نسخة كالي لينكس: تبقى مفاتيح مزوّدي الذكاء الاصطناعي محفوظة بعد إغلاق التطبيق.
+- نسخة ويندوز: لم يعد إعداد WSL يشغّل ملفاً من المجلد المؤقت.
+
+## 0.1.0-beta.59 (2026-12-22)
 
 - ويندوز: يُثبَّت OWL ROOT في مجلد Program Files لجميع حسابات الجهاز، ويطلب التثبيت والتحديث موافقة المدير.
 - ويندوز: ينقل التحديث من beta.55 النسخة المثبتة تلقائياً مع الاحتفاظ بالبيانات والجلسات وتوزيعات WSL، وتُنشأ اختصارات قائمة ابدأ وسطح المكتب من جديد.
