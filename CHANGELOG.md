@@ -4,6 +4,16 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.61 (2026-12-22)
+
+- All editions: long terminal output no longer disappears. The terminal shows the last 50,000 lines, and older lines stay in a full record with search and saving to a file.
+- All editions: the built-in browser has its own tabs with site icons, and links that open a new window become tabs inside it.
+- All editions: browser downloads go to the Downloads folder in Kali, with progress and cancel. A file never replaces another, and nothing is opened by itself.
+- All editions: page tabs show each tool's icon, shrink when there are many, and have a searchable list.
+- All editions: requests from paired AI applications wait their turn instead of being refused for speed.
+- All editions: every section of the command library has an English name in the English interface.
+- Windows: the browser tells sites it runs on Linux, so they offer files that suit Kali. This can be turned off in the downloads panel.
+
 ## 0.1.0-beta.60 (2026-12-22)
 
 - All editions: smart automation leaves excluded addresses out of the first network sweep. In earlier versions, a sweep of a range also reached the excluded addresses inside it. Updating is recommended.
@@ -354,6 +364,16 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.61 (2026-12-22)
+
+- جميع النسخ: لم تعد مخرجات الطرفية الطويلة تختفي. تعرض الطرفية آخر 50,000 سطر، وتبقى الأسطر الأقدم في سجل كامل فيه بحث وحفظ في ملف.
+- جميع النسخ: للمتصفح المدمج تبويباته الخاصة مع أيقونات المواقع، وتصبح الروابط التي تفتح نافذة جديدة تبويبات داخله.
+- جميع النسخ: تُحفظ تنزيلات المتصفح في مجلد Downloads داخل كالي، مع عرض التقدم وإمكان الإلغاء. لا يحل ملف محل آخر، ولا يُفتح شيء تلقائياً.
+- جميع النسخ: تعرض تبويبات الصفحات أيقونة كل أداة، وتتقلص عند كثرتها، ولها قائمة فيها بحث.
+- جميع النسخ: تنتظر طلبات تطبيقات الذكاء الاصطناعي المقترنة دورها بدلاً من رفضها بسبب السرعة.
+- جميع النسخ: لكل قسم في مكتبة الأوامر اسم إنجليزي في الواجهة الإنجليزية.
+- نسخة ويندوز: يعرّف المتصفح نفسه للمواقع على أنه يعمل على لينكس، فتعرض ملفات تناسب كالي. يمكن إيقاف ذلك من لوحة التنزيلات.
 
 ### 0.1.0-beta.60 (2026-12-22)
 
