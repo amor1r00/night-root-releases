@@ -2,7 +2,7 @@
 
 English | [العربية](#سجل-الإصدارات)
 
-All notable changes to NIGHT ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
+All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
 ## 0.1.0-beta.60 (2026-12-22)
 
@@ -353,7 +353,7 @@ All notable changes to NIGHT ROOT. Full release notes for each version are avail
 
 [English](#changelog) | العربية
 
-أبرز التغييرات في NIGHT ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
 
 ### 0.1.0-beta.60 (2026-12-22)
 
