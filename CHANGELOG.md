@@ -4,6 +4,18 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.64 (2026-12-23)
+
+- All editions: packs, the store and themes are one section in the side bar, with search, filters and a page that shows what an extension adds before you install it.
+- All editions: extensions with code, as an experimental feature that is off until you turn it on. Each one runs inside Kali in a box without network and without access to your files.
+- All editions: extensions can be created, tried and packed from inside the application, in Python, C++ or Lua, with a guide in Arabic and English.
+- All editions: back and forward through the pages you visited, and undo for closing a page or a terminal and for removing something from the library.
+- All editions: Refresh checks installed tools, updates, files and extensions without restarting the interface.
+- All editions: Home has its own side panel, and the right-click menu belongs to the application.
+- All editions: the attack map has four views: a tree, rings, a 3D space and a table of ports.
+- All editions: a question about replacing a file no longer returns for a moment after it is answered.
+- All editions: the terms of use and the privacy policy changed to cover extensions, and are accepted once after the update.
+
 ## 0.1.0-beta.63 (2026-12-23)
 
 - All editions: the full record of a terminal uses far less memory. At its limit of 64 million characters it took about 1 GB, and now takes about 64 MB, or twice that for text outside the Latin alphabet.
@@ -380,7 +392,19 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
 
-### 0.1.0-beta.63 (2026-12-23)
+### 0.1.0-beta.64 (2026-12-23)
+
+- جميع النسخ: صارت الحزم والمتجر والمظاهر قسماً واحداً في الشريط الجانبي، فيه بحث وفلاتر وصفحة تعرض ما تضيفه الإضافة قبل تثبيتها.
+- جميع النسخ: إضافات الشيفرة، ميزة تجريبية مغلقة حتى تفعّلها. تعمل كل إضافة داخل كالي في صندوق بلا شبكة وبلا وصول إلى ملفاتك.
+- جميع النسخ: يمكن إنشاء الإضافات وتجربتها وتغليفها من داخل التطبيق بلغة Python أو C++‎ أو Lua، مع دليل بالعربية والإنجليزية.
+- جميع النسخ: رجوع وتقدّم بين الصفحات التي زرتها، وتراجع عن إغلاق صفحة أو طرفية وعن حذف عنصر من المكتبة.
+- جميع النسخ: يفحص التحديث الأدوات المثبتة وتحديثات التطبيق والملفات والإضافات دون إعادة تشغيل الواجهة.
+- جميع النسخ: للرئيسية لوحة جانبية خاصة بها، وصارت قائمة النقر الأيمن خاصة بالتطبيق.
+- جميع النسخ: لخريطة الهجوم أربع طرق عرض: شجرة، وحلقات، وفضاء ثلاثي الأبعاد، وجدول للمنافذ.
+- جميع النسخ: لم يعد سؤال استبدال الملف يظهر مجدداً للحظة بعد الإجابة عنه.
+- جميع النسخ: تغيّرت شروط الاستخدام وسياسة الخصوصية لتشمل الإضافات، وتُطلب الموافقة عليها مرة واحدة بعد التحديث.
+
+## 0.1.0-beta.63 (2026-12-23)
 
 - جميع النسخ: صار السجل الكامل للطرفية يستهلك ذاكرة أقل بكثير. كان عند حده، وهو 64 مليون حرف، يشغل نحو 1 غيغابايت، وصار يشغل نحو 64 ميغابايت، أو ضعفها للنصوص غير اللاتينية.
 - جميع النسخ: يبقى سجل الطرفية المفتوح على ما كان عليه لحظة فتحه، ولو حذفت الطرفية أقدم أسطرها أو مُسحت.
