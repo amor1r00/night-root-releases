@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.63 (2026-12-23)
+
+- All editions: the full record of a terminal uses far less memory. At its limit of 64 million characters it took about 1 GB, and now takes about 64 MB, or twice that for text outside the Latin alphabet.
+- All editions: an open terminal record keeps showing what it had when you opened it, even if the terminal drops its oldest lines or is cleared.
+- All editions: reports, exported strategies and terminal records are always saved as new files, named with your local time. In earlier versions, saving two automation reports of the same kind and format within one minute replaced the first one.
+- All editions: the packs page says when your choice of which packs are on cannot be saved, and packs stay off when it cannot be read.
+- All editions: an older theme is no longer removed when an installed pack has the same id and version but different content.
+- All editions: a download that is still running always stays in the downloads list.
+
 ## 0.1.0-beta.62 (2026-12-22)
 
 - All editions: 52 tools were added to the command library, which now holds 112 tools and 540 explained commands. Four new groups: Forensics, Reverse engineering, Crypto & stego, and Binary exploitation.
@@ -370,6 +379,15 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.63 (2026-12-23)
+
+- جميع النسخ: صار السجل الكامل للطرفية يستهلك ذاكرة أقل بكثير. كان عند حده، وهو 64 مليون حرف، يشغل نحو 1 غيغابايت، وصار يشغل نحو 64 ميغابايت، أو ضعفها للنصوص غير اللاتينية.
+- جميع النسخ: يبقى سجل الطرفية المفتوح على ما كان عليه لحظة فتحه، ولو حذفت الطرفية أقدم أسطرها أو مُسحت.
+- جميع النسخ: تُحفظ التقارير والاستراتيجيات المصدَّرة وسجلات الطرفية دائماً في ملفات جديدة، بالتوقيت المحلي. في الإصدارات السابقة كان حفظ تقريري أتمتة من النوع والصيغة نفسيهما خلال دقيقة واحدة يستبدل الأول.
+- جميع النسخ: تذكر صفحة الحزم إن تعذّر حفظ اختيارك للحزم المفعّلة، وتبقى الحزم متوقفة إن تعذّرت قراءته.
+- جميع النسخ: لم يعد يُحذف مظهر قديم عند وجود حزمة مثبتة لها المعرّف والإصدار نفسهما ومحتوى مختلف.
+- جميع النسخ: يبقى التنزيل الجاري في قائمة التنزيلات دائماً.
 
 ### 0.1.0-beta.62 (2026-12-22)
 
