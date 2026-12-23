@@ -4,6 +4,20 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.65 (2026-12-23)
+
+- All editions: corrections from a review of the application's source code. There are no new features.
+- All editions: automation reads every line a step prints, up to 20,000 lines. In earlier versions, a step that printed more than 3,000 lines lost its first results. Updating is recommended.
+- All editions: a re-check marks a vulnerability as fixed only when the check finished and reached the target.
+- All editions: Resume waits for the earlier steps to stop, a run ends when the time of its profile is over, and a settings file that cannot be read is not replaced.
+- All editions: a command from a paired AI application that is stopped before it begins does not run.
+- All editions: the window keeps answering during a large paste, and an extension that stops responding can be stopped.
+- All editions: editing a tool you added keeps its favourite commands and their categories.
+- All editions: in the file panel, links to folders open as folders, and open folders stay open after a refresh.
+- Windows: terminals open again after the Kali user name is changed.
+- Windows: a slow request no longer ends a copy that is running, and archives with read-only folders are extracted.
+- Kali Linux: changing the password works when sudo is set up without one.
+
 ## 0.1.0-beta.64 (2026-12-23)
 
 - All editions: packs, the store and themes are one section in the side bar, with search, filters and a page that shows what an extension adds before you install it.
@@ -391,6 +405,20 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.65 (2026-12-23)
+
+- جميع النسخ: تصحيحات من مراجعة لشيفرة التطبيق، بلا ميزات جديدة.
+- جميع النسخ: تقرأ الأتمتة كل سطر تطبعه الخطوة، حتى 20,000 سطر. في الإصدارات السابقة كانت الخطوة التي تطبع أكثر من 3000 سطر تفقد نتائجها الأولى. يُنصح بالتحديث.
+- جميع النسخ: لا تُسجَّل الثغرة «مُصلَّحة» إلا إذا اكتملت إعادة الفحص ووصلت إلى الهدف.
+- جميع النسخ: ينتظر الاستئناف توقف الخطوات السابقة، وينتهي التشغيل عند انتهاء وقت ملفه، ولا يُستبدل ملف إعدادات تعذرت قراءته.
+- جميع النسخ: لا يُنفَّذ أمر من تطبيق ذكاء اصطناعي مقترن أُوقف قبل أن يبدأ.
+- جميع النسخ: تبقى النافذة تستجيب أثناء لصق نص كبير، ويمكن إيقاف إضافة توقفت عن الاستجابة.
+- جميع النسخ: تعديل أداة أضفتها يُبقي أوامرها المفضلة وتصنيفاتها.
+- جميع النسخ: في لوحة الملفات تُفتح الروابط إلى المجلدات كأنها مجلدات، وتبقى المجلدات المفتوحة مفتوحة بعد التحديث.
+- Windows: تفتح الطرفيات مجدداً بعد تغيير اسم مستخدم كالي.
+- Windows: لم يعد طلب بطيء يُنهي نسخاً جارياً، وتُفك الأرشيفات التي فيها مجلدات للقراءة فقط.
+- Kali Linux: يعمل تغيير كلمة المرور إذا كان sudo مُعدّاً بلا كلمة مرور.
 
 ### 0.1.0-beta.64 (2026-12-23)
 
