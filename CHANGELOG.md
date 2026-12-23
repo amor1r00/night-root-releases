@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.66 (2026-12-23)
+
+- All editions: a video in full screen inside the built-in browser fills the page area instead of leaving empty strips beside it. A button in the browser's bar shows the whole video again, and upright videos stay whole.
+- All editions: new users start with the NIGHT ROOT theme. A theme you chose before is kept.
+- All editions: extensions reviewed by the team carry a filled blue seal.
+
 ## 0.1.0-beta.65 (2026-12-23)
 
 - All editions: corrections from a review of the application's source code. There are no new features.
@@ -405,6 +411,12 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.66 (2026-12-23)
+
+- جميع النسخ: في وضع ملء الشاشة داخل المتصفح المدمج، يملأ الفيديو مساحة الصفحة بدلاً من ترك فراغ على جانبيه. يعيده زر في شريط المتصفح كاملاً، ويبقى الفيديو الطولي كاملاً.
+- جميع النسخ: يبدأ المستخدم الجديد بمظهر NIGHT ROOT، ويبقى المظهر الذي اخترته من قبل.
+- جميع النسخ: تحمل الإضافات التي راجعها الفريق ختماً أزرق مملوءاً.
 
 ### 0.1.0-beta.65 (2026-12-23)
 
