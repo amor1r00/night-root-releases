@@ -4,6 +4,12 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.67 (2026-12-24)
+
+- All editions: starting a scan in Smart automation asks for a target and a scan depth only. Pointing at a depth shows what it does and its limits.
+- All editions: the scope and exclusions, approvals, proxy, VPN and wordlists are in one scan settings window. What differs from the defaults is listed before you start.
+- All editions: a scan that no active strategy fits now says so instead of ending with an empty screen.
+
 ## 0.1.0-beta.66 (2026-12-23)
 
 - All editions: a video in full screen inside the built-in browser fills the page area instead of leaving empty strips beside it. A button in the browser's bar shows the whole video again, and upright videos stay whole.
@@ -411,6 +417,12 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.67 (2026-12-24)
+
+- جميع النسخ: يطلب بدء الفحص في الأتمتة الذكية الهدف ونمط الفحص فقط. وعند الإشارة إلى أي نمط يظهر ما يفعله وحدوده.
+- جميع النسخ: جُمع النطاق والأهداف المستثناة والموافقات والوسيط والـVPN وقوائم الكلمات في نافذة واحدة لإعدادات الفحص. ويظهر ما يختلف عن الافتراضي قبل البدء.
+- جميع النسخ: إذا لم توجد استراتيجية مفعّلة تناسب الهدف، يوضح الفحص ذلك بدلاً من أن ينتهي بشاشة فارغة.
 
 ### 0.1.0-beta.66 (2026-12-23)
 
