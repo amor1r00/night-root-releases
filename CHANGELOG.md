@@ -4,6 +4,18 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.71 (2026-12-24)
+
+- All editions: moving a folder to another disk no longer loses what another program writes in it meanwhile. If the contents change during the move, nothing is moved. In earlier versions, files added or changed at that moment were deleted with the original. Updating is recommended.
+- All editions: a long conversation with the team shows the newest messages, and a message sent again after a failed connection is not written twice.
+- All editions: a report that the team may still answer is no longer dropped from the list when many are sent.
+- All editions: a ZAP report that was cut short no longer marks a finding as fixed.
+- All editions: the team's pictures are requested from Instagram once a day at most, also after a failure.
+- All editions: Settings opened with its shortcut from the terminal takes the keyboard, so Escape closes it and typing no longer reaches the terminal.
+- All editions: the hint about skipping is gone from the launch screens, and the team's line is larger and closer to the name.
+- All editions: supporting the project has a card in Home's side panel and a section at the end of Settings.
+- Windows: changing the Kali user name asks you to save edited files first. In earlier versions, unsaved text in the editor was lost.
+
 ## 0.1.0-beta.70 (2026-12-24)
 
 - All editions: when a command needs a file that is missing or still compressed in Kali, such as rockyou, the application says so and can write the installation or the unpacking before the command, on the same line. You run it yourself.
@@ -447,6 +459,18 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.71 (2026-12-24)
+
+- جميع النسخ: لم يعد نقل مجلد إلى قرص آخر يُضيع ما يكتبه برنامج آخر فيه أثناء النقل. إذا تغيّرت المحتويات أثناء النقل فلا يُنقل شيء. كانت الملفات التي تُضاف أو تتغير في تلك اللحظة تُحذف مع الأصل في الإصدارات السابقة. يُنصح بالتحديث.
+- جميع النسخ: تعرض المحادثة الطويلة مع الفريق أحدث الرسائل، ولا تتكرر الرسالة عند إعادة إرسالها بعد انقطاع الاتصال.
+- جميع النسخ: لم يعد البلاغ الذي قد يرد عليه الفريق يُحذف من القائمة عند إرسال بلاغات كثيرة.
+- جميع النسخ: لم يعد تقرير ZAP غير المكتمل يجعل النتيجة تظهر على أنها أُصلحت.
+- جميع النسخ: تُطلب صور الفريق من إنستغرام مرة واحدة في اليوم على الأكثر، حتى بعد الفشل.
+- جميع النسخ: عند فتح الإعدادات باختصارها من الطرفية، يغلقها مفتاح Escape، ولا تصل الكتابة إلى الطرفية خلفها.
+- جميع النسخ: اختفى تلميح التخطي من شاشات البداية، وأصبح سطر الفريق أكبر وأقرب إلى الاسم.
+- جميع النسخ: لدعم المشروع بطاقة في اللوحة الجانبية للرئيسية، وقسم في آخر الإعدادات.
+- Windows: يطلب تغيير اسم مستخدم كالي حفظ الملفات المعدلة أولاً. كان النص غير المحفوظ في المحرر يضيع في الإصدارات السابقة.
 
 ### 0.1.0-beta.70 (2026-12-24)
 
