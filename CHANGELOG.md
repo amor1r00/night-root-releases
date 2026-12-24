@@ -4,6 +4,14 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.70 (2026-12-24)
+
+- All editions: when a command needs a file that is missing or still compressed in Kali, such as rockyou, the application says so and can write the installation or the unpacking before the command, on the same line. You run it yourself.
+- All editions: automation skips a step whose word list is missing and gives the reason.
+- All editions: library commands of hashcat, Gobuster, ffuf, dnsrecon, httpx, hashid and Ghidra are corrected for current versions of Kali, which changed their files or options.
+- All editions: up to 15 reports a day are accepted from each internet address. Reports from 0.1.0-beta.68 are accepted until 15 January 2027.
+- Windows: setup unpacks rockyou, and word lists lost during setup come back when the application starts.
+
 ## 0.1.0-beta.69 (2026-12-24)
 
 - All editions: My reports, in the report window, shows each report you sent, its state and the team's answers, and you can write back with no account.
@@ -439,6 +447,14 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.70 (2026-12-24)
+
+- جميع النسخ: إذا احتاج الأمر إلى ملف ناقص أو ما زال مضغوطاً في كالي، مثل rockyou، يخبرك التطبيق ويمكنه كتابة التثبيت أو فك الضغط قبل الأمر في السطر نفسه. وتشغّله بنفسك.
+- جميع النسخ: تتخطى الأتمتة الخطوة التي قائمة كلماتها ناقصة وتذكر السبب.
+- جميع النسخ: صُححت أوامر hashcat وGobuster وffuf وdnsrecon وhttpx وhashid وGhidra في المكتبة لتوافق إصدارات كالي الحالية التي غيّرت ملفاتها أو خياراتها.
+- جميع النسخ: يُقبل من كل عنوان إنترنت 15 بلاغاً في اليوم. وتُقبل البلاغات من الإصدار 0.1.0-beta.68 حتى 15 كانون الثاني 2027.
+- Windows: يفك الإعداد ضغط rockyou، وتعود قوائم الكلمات التي فُقدت أثناء الإعداد عند بدء تشغيل التطبيق.
 
 ### 0.1.0-beta.69 (2026-12-24)
 
