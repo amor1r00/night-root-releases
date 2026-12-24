@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.68 (2026-12-24)
+
+- All editions: report a problem, a suggestion or a vulnerability from inside the application, with pictures or a short video and no account. The flag is above Settings, and the window shows everything before it is sent.
+- All editions: a direct contact page with the official Instagram account and the support team, and a page for supporting the project by Qi Card.
+- All editions: two themes, CYBER and CODE RAIN.
+- All editions: a video in full screen inside the browser no longer makes the whole window full screen.
+- All editions: closing or updating the application before it finished opening no longer keeps the last session from opening next time.
+- All editions: the Privacy Policy describes reports and the contact page, so the terms are accepted again.
+
 ## 0.1.0-beta.67 (2026-12-24)
 
 - All editions: starting a scan in Smart automation asks for a target and a scan depth only. Pointing at a depth shows what it does and its limits.
@@ -417,6 +426,15 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.68 (2026-12-24)
+
+- جميع النسخ: الإبلاغ عن مشكلة أو ثغرة وإرسال اقتراح من داخل التطبيق، مع صور أو فيديو قصير وبلا حساب. العلم فوق الإعدادات، وتعرض النافذة كل شيء قبل إرساله.
+- جميع النسخ: صفحة تواصل مباشر تضم الحساب الرسمي على إنستغرام وفريق الدعم، وصفحة لدعم المشروع بكي كارد.
+- جميع النسخ: مظهران جديدان، CYBER وCODE RAIN.
+- جميع النسخ: لم يعد الفيديو في وضع ملء الشاشة داخل المتصفح يكبّر النافذة كلها.
+- جميع النسخ: لم يعد إغلاق التطبيق أو تحديثه قبل أن يكتمل فتحه يمنع فتح الجلسة السابقة في المرة التالية.
+- جميع النسخ: تصف سياسة الخصوصية البلاغات وصفحة التواصل، لذلك تُقبل الشروط من جديد.
 
 ### 0.1.0-beta.67 (2026-12-24)
 
