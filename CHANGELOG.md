@@ -4,6 +4,19 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.69 (2026-12-24)
+
+- All editions: My reports, in the report window, shows each report you sent, its state and the team's answers, and you can write back with no account.
+- All editions: the IP address, network, country and time of a report are kept for 90 days to protect the service from abuse. The report window says so before you send.
+- All editions: every tool in the library has an icon, whether it is installed or not.
+- All editions: the progress of a Kali update stays visible when Settings is closed, and closing the application during an update asks first.
+- All editions: at an interface size other than 100%, the terminal selects the text the mouse points at, and clicks in Kali's desktop applications land in the right place.
+- All editions: the right-click menu and confirmation questions open above windows instead of behind them.
+- Windows: setup brings the new Kali fully up to date, tries an interrupted download again, and is not stopped by a tool that Kali has removed.
+- Windows: a Kali whose tool icons are missing gets them back when the application starts.
+- Windows: hashcat can use supported NVIDIA, AMD and Intel graphics cards. AMD and Intel support has not been tested on real cards yet.
+- All editions: the Privacy Policy describes the answers, the data kept with a report and the graphics libraries, so the terms are accepted again.
+
 ## 0.1.0-beta.68 (2026-12-24)
 
 - All editions: report a problem, a suggestion or a vulnerability from inside the application, with pictures or a short video and no account. The flag is above Settings, and the window shows everything before it is sent.
@@ -426,6 +439,19 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.69 (2026-12-24)
+
+- جميع النسخ: تعرض صفحة «بلاغاتي» في نافذة البلاغات كل بلاغ أرسلته وحالته وردود الفريق، ويمكنك الرد منها بلا حساب.
+- جميع النسخ: يُحفظ مع البلاغ عنوان IP والشبكة والدولة ووقت الإرسال مدة 90 يوماً للحماية من إساءة الاستخدام. وتوضح نافذة البلاغات ذلك قبل الإرسال.
+- جميع النسخ: لكل أداة في المكتبة أيقونة، سواء كانت مثبتة أم لا.
+- جميع النسخ: تبقى نسبة تحديث كالي ظاهرة بعد إغلاق الإعدادات، ويسأل التطبيق قبل إغلاقه أثناء التحديث.
+- جميع النسخ: عند أي حجم للواجهة غير 100% يُحدَّد النص في الطرفية حيث يشير المؤشر، وتصل النقرات في تطبيقات كالي الرسومية إلى موضعها.
+- جميع النسخ: تُفتح قائمة النقر بالزر الأيمن وأسئلة التأكيد فوق النوافذ لا خلفها.
+- Windows: يحدّث الإعداد نظام كالي الجديد بالكامل، ويعيد التنزيل الذي ينقطع، ولا توقفه أداة أزالتها كالي من مستودعها.
+- Windows: تعود أيقونات الأدوات الناقصة في كالي عند بدء تشغيل التطبيق.
+- Windows: يمكن لأداة hashcat استخدام بطاقات الرسوميات المدعومة من NVIDIA وAMD وIntel. ولم يُختبر دعم AMD وIntel على بطاقات حقيقية بعد.
+- جميع النسخ: تصف سياسة الخصوصية الردود والبيانات المحفوظة مع البلاغ ومكتبات بطاقات الرسوميات، لذلك تُقبل الشروط من جديد.
 
 ### 0.1.0-beta.68 (2026-12-24)
 
