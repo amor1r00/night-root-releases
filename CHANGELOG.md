@@ -4,6 +4,13 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.75 (2026-12-25)
+
+- All editions: in the Arabic interface, every side panel starts from the left, like the tools list: the icon, the name, then the count.
+- All editions: favorite tools stand under their sections, as in the tools list, and you order them within each section.
+- All editions: a long Arabic name in a side panel is shortened at its end, so its beginning can always be read.
+- All editions: the right-click menu of a tool, a recipe or a scan opens beside it instead of over the side bar.
+
 ## 0.1.0-beta.74 (2026-12-25)
 
 - All editions: the star in the side bar opens your favorite tools, in the order you choose. Add a tool with its star in the tools list, on its page, or in its right-click menu.
@@ -493,6 +500,13 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.75 (2026-12-25)
+
+- جميع النسخ: تبدأ كل اللوحات الجانبية من اليسار في الواجهة العربية كما في قائمة الأدوات: الأيقونة ثم الاسم ثم العدد.
+- جميع النسخ: تظهر الأدوات المفضلة تحت مساراتها كما في قائمة الأدوات، وترتبها داخل كل مسار.
+- جميع النسخ: يُختصر الاسم العربي الطويل في اللوحة الجانبية من آخره، فيبقى أوله مقروءاً دائماً.
+- جميع النسخ: تُفتح قائمة النقر بالزر الأيمن على أداة أو وصفة أو فحص بجانبها، لا فوق الشريط الجانبي.
 
 ### 0.1.0-beta.74 (2026-12-25)
 
