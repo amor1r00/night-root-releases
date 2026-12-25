@@ -4,6 +4,24 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.76 (2026-12-25)
+
+- All editions: corrections from two reviews of the whole application. Updating is recommended.
+- All editions: every side panel, its sections, the ready recipes and the built-in strategies have an icon, and so do the scan depths and the automation tabs.
+- All editions: files moved to another disk are deleted from the first only after the copies are safely on the second, and stopping a permanent delete stops it.
+- All editions: the last session opens again after a power cut damaged the start record, and an extension whose update was cut off stays installed.
+- All editions: an AI app asks each time when the target of a scan command cannot be compared with the scope, or a file would end up in a place that starts by itself or holds secrets.
+- All editions: your confirmation that you are authorized holds only for the targets you confirmed.
+- All editions: an exploit is called an exact match only when the version is the same, including its letter.
+- All editions: passwords that Hashcat writes as codes are shown as they are.
+- All editions: a download is called finished only when all of it has arrived, and no more than eight run at once.
+- All editions: a Kali program whose picture was cut off stays open, and you can reconnect to it.
+- All editions: you can stop sending the files of a report, and send the rest later.
+- Windows: files whose names hold characters such as a colon or a question mark open, save and delete from the side panel.
+- Windows: closing a terminal asks about the program that runs in it, also when another program had left that terminal.
+- Windows: removing Kali deletes only the disk of that Kali, and other files in its folder stay.
+- Kali Linux: closing the password question of an update no longer disconnects the AI apps.
+
 ## 0.1.0-beta.75 (2026-12-25)
 
 - All editions: in the Arabic interface, every side panel starts from the left, like the tools list: the icon, the name, then the count.
@@ -500,6 +518,24 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.76 (2026-12-25)
+
+- جميع النسخ: تصحيحات من مراجعتين للتطبيق كاملاً. يُنصح بالتحديث.
+- جميع النسخ: لكل لوحة جانبية وأقسامها، وللوصفات الجاهزة والاستراتيجيات المدمجة، أيقونات، وكذلك أنماط الفحص وتبويبات الأتمتة.
+- جميع النسخ: لا تُحذف الملفات المنقولة إلى قرص آخر من القرص الأول إلا بعد استقرار النسخ على الثاني، وإيقاف الحذف النهائي يوقفه فعلاً.
+- جميع النسخ: تُفتح الجلسة الأخيرة من جديد إذا أتلف انقطاع الكهرباء سجل بدء التشغيل، وتبقى الإضافة التي انقطع تحديثها مثبتة.
+- جميع النسخ: يسألك تطبيق الذكاء الاصطناعي في كل مرة عندما لا يمكن مقارنة هدف أمر الفحص بالنطاق، أو كان الملف سينتهي في مكان يعمل من تلقاء نفسه أو يحفظ أسراراً.
+- جميع النسخ: يسري تأكيدك أن لديك تخويلاً على الأهداف التي أكدتها فقط.
+- جميع النسخ: لا توصف ثغرة بأنها مطابقة تامة إلا إذا كان الإصدار نفسه بحرفه الأخير.
+- جميع النسخ: تظهر كلمات المرور التي يكتبها ‎Hashcat‎ رموزاً كما هي.
+- جميع النسخ: لا يوصف التنزيل بأنه اكتمل إلا بعد وصوله كله، ولا يعمل أكثر من ثمانية تنزيلات معاً.
+- جميع النسخ: يبقى برنامج كالي مفتوحاً عندما ينقطع عرضه، ويمكنك إعادة الاتصال به.
+- جميع النسخ: يمكنك إيقاف إرسال ملفات البلاغ، وإرسال الباقي لاحقاً.
+- Windows: تُفتح الملفات التي تحوي أسماؤها رموزاً مثل النقطتين وعلامة الاستفهام وتُحفظ وتُحذف من اللوحة الجانبية.
+- Windows: يسألك إغلاق الطرفية عن البرنامج الذي يعمل فيها، حتى إن كان برنامج آخر قد غادرها.
+- Windows: لا تحذف إزالة كالي إلا قرص ذلك الكالي، وتبقى الملفات الأخرى في مجلده.
+- Kali Linux: لم يعد إغلاق سؤال كلمة المرور عند التحديث يقطع اتصال تطبيقات الذكاء الاصطناعي.
 
 ### 0.1.0-beta.75 (2026-12-25)
 
