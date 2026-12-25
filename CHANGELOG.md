@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.74 (2026-12-25)
+
+- All editions: the star in the side bar opens your favorite tools, in the order you choose. Add a tool with its star in the tools list, on its page, or in its right-click menu.
+- All editions: recipes have a side panel, with your own first and the ready ones by section.
+- All editions: automation has a side panel with the state of the scan, its settings, the strategies and earlier scans. One click prepares another scan like an earlier one, which you start yourself.
+- All editions: every entry of the title bar and right-click menus has an icon, and tools, recipes, extensions and earlier scans have a right-click menu of their own.
+- All editions: the icon marked in the side bar always matches the panel beside it.
+- All editions: in English, the arrow of a closed section points the right way.
+
 ## 0.1.0-beta.73 (2026-12-25)
 
 - All editions: a magnifier above the tools list finds a tool by its name, program or section, in Arabic and English.
@@ -484,6 +493,15 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.74 (2026-12-25)
+
+- جميع النسخ: تفتح النجمة في الشريط الجانبي أدواتك المفضلة بالترتيب الذي تختاره. أضف أداة من نجمتها في قائمة الأدوات، أو في صفحتها، أو من قائمة النقر بالزر الأيمن.
+- جميع النسخ: للوصفات لوحة جانبية تعرض وصفاتك أولاً، ثم الجاهزة حسب القسم.
+- جميع النسخ: للأتمتة لوحة جانبية فيها حالة الفحص وإعداداته والاستراتيجيات والفحوص السابقة. وتجهّز نقرة واحدة فحصاً مماثلاً لفحص سابق، ثم تبدؤه بنفسك.
+- جميع النسخ: لكل خيار في قوائم الشريط العلوي وقوائم النقر بالزر الأيمن أيقونة، وللأدوات والوصفات والإضافات والفحوص السابقة قائمة نقر بالزر الأيمن خاصة بها.
+- جميع النسخ: تطابق الأيقونة المحددة في الشريط الجانبي اللوحة المجاورة لها دائماً.
+- جميع النسخ: يشير سهم القسم المغلق إلى الجهة الصحيحة في الواجهة الإنجليزية.
 
 ### 0.1.0-beta.73 (2026-12-25)
 
