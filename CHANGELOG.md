@@ -4,6 +4,20 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.72 (2026-12-25)
+
+- All editions: a review of the whole application, with corrections and no new features. Updating is recommended.
+- All editions: leaving or updating the application, and closing the tab of a Kali program, asks first when something is still running.
+- All editions: tools you added can be renamed again, and forms ask before they discard what you wrote.
+- All editions: a finding is called fixed only when the scan looked at everything the earlier one did, and what a scan found is kept when it is stopped or paused.
+- All editions: a name given as the target is scanned itself, and so is each name that shares an address with another.
+- All editions: the technical report contains everything that was found, and hiding passwords also covers keys and tokens.
+- All editions: an AI app always asks about files of secrets and about targets that cannot be compared with the scope. Agreeing to one step covers that step only.
+- All editions: a cut or damaged tar archive is reported, and a move that could not delete everything in the original says that the copy is whole.
+- All editions: a report sent again after a lost connection is not created twice, and files that did not arrive can be sent again later.
+- All editions: the Privacy Policy names connections it did not mention before, so the terms are accepted again. Nothing connects to the internet by itself before that.
+- Windows: a first setup of Kali that was cut off is told at the next start, and closing the application during setup asks first.
+
 ## 0.1.0-beta.71 (2026-12-24)
 
 - All editions: moving a folder to another disk no longer loses what another program writes in it meanwhile. If the contents change during the move, nothing is moved. In earlier versions, files added or changed at that moment were deleted with the original. Updating is recommended.
@@ -459,6 +473,20 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.72 (2026-12-25)
+
+- جميع النسخ: مراجعة للتطبيق كاملاً مع تصحيحات ودون ميزات جديدة. يُنصح بالتحديث.
+- جميع النسخ: يسألك التطبيق قبل الخروج أو التحديث، وقبل إغلاق تبويب برنامج من كالي، إذا كان شيء ما زال يعمل.
+- جميع النسخ: عادت إعادة تسمية أدواتك الخاصة إلى العمل، وتسألك النوافذ قبل تجاهل ما كتبته.
+- جميع النسخ: لا توصف نتيجة بأنها أُصلحت إلا إذا فحص التشغيل كل ما فحصه السابق، ويُحفظ ما وجده الفحص عند إيقافه أو تعليقه.
+- جميع النسخ: يُفحص الاسم الذي تحدده هدفاً نفسه، وكذلك كل اسم يشترك مع غيره في عنوان واحد.
+- جميع النسخ: يحوي التقرير الفني كل ما وُجد، ويشمل إخفاء كلمات المرور المفاتيح والرموز.
+- جميع النسخ: يسألك تطبيق الذكاء الاصطناعي دائماً عن ملفات الأسرار والأهداف التي لا يمكن مقارنتها بالنطاق. والموافقة على خطوة تشمل تلك الخطوة وحدها.
+- جميع النسخ: يُبلَّغ عن أرشيف tar المقطوع أو التالف، ويوضح النقل الذي لم يستطع حذف الأصل كله أن النسخة كاملة.
+- جميع النسخ: لا يُنشأ البلاغ مرتين عند إعادة إرساله بعد انقطاع الاتصال، ويمكن إعادة إرسال الملفات التي لم تصل لاحقاً.
+- جميع النسخ: تذكر سياسة الخصوصية اتصالات لم تكن مذكورة فيها، لذلك تُطلب الموافقة على الشروط مرة أخرى. ولا يتصل شيء بالإنترنت من تلقاء نفسه قبلها.
+- Windows: إذا انقطع الإعداد الأول لكالي أخبرك التطبيق عند التشغيل التالي، ويسألك قبل الإغلاق أثناء الإعداد.
 
 ### 0.1.0-beta.71 (2026-12-24)
 
