@@ -4,6 +4,17 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.73 (2026-12-25)
+
+- All editions: a magnifier above the tools list finds a tool by its name, program or section, in Arabic and English.
+- All editions: a zsh command history damaged by a power cut, which showed "corrupt history file" in every new terminal, is mended before a terminal opens. The damaged file is kept beside it.
+- All editions: the question before leaving names every terminal in which a program runs, and any terminal that does not answer.
+- All editions: a finding is called fixed only when every strategy of the earlier scan stayed on for the whole scan. A step you ran yourself does not count.
+- All editions: a change made in automation a moment before the application closes is saved.
+- All editions: the records of two terminals can be saved at the same time.
+- All editions: when some files of a report did not arrive, you can leave them and write a new report.
+- All editions: the assistant says when its settings file was damaged and an earlier copy is used.
+
 ## 0.1.0-beta.72 (2026-12-25)
 
 - All editions: a review of the whole application, with corrections and no new features. Updating is recommended.
@@ -473,6 +484,17 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.73 (2026-12-25)
+
+- جميع النسخ: عدسة أعلى قائمة الأدوات تجد الأداة باسمها أو برنامجها أو قسمها، بالعربية والإنجليزية.
+- جميع النسخ: سجل أوامر zsh الذي أتلفه انقطاع الكهرباء، وكان يعرض «corrupt history file» في كل طرفية جديدة، يُصلَح قبل فتح الطرفية. ويُحتفظ بالملف التالف بجانبه.
+- جميع النسخ: يذكر السؤال قبل الخروج كل طرفية يعمل فيها برنامج، وكل طرفية لم تُجب.
+- جميع النسخ: لا توصف نتيجة بأنها أُصلحت إلا إذا بقيت كل استراتيجيات الفحص السابق مفعّلة طوال الفحص. ولا تُحسب الخطوة التي شغّلتها بنفسك.
+- جميع النسخ: يُحفظ التغيير الذي تجريه في الأتمتة قبل إغلاق التطبيق بلحظة.
+- جميع النسخ: يمكن حفظ سجلي طرفيتين في الوقت نفسه.
+- جميع النسخ: إذا لم تصل بعض ملفات البلاغ، يمكنك تركها وكتابة بلاغ جديد.
+- جميع النسخ: يوضح المساعد أن ملف إعداداته كان تالفاً وأن نسخة سابقة هي المستعملة.
 
 ### 0.1.0-beta.72 (2026-12-25)
 
