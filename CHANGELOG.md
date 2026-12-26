@@ -4,6 +4,16 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.79 (2026-12-26)
+
+- All editions: the window has one bar in place of two. It moves the window, and holds the buttons to minimize, maximize and close it, also over the opening, the settings and questions.
+- All editions: in a narrow window, or with a large interface size, the bar gives up its address box before anything else.
+- All editions: if the interface does not open within 20 seconds, the bar of the system comes back, so the window can be closed.
+- All editions: a backdrop you make never replaces another without a question, also when the names look alike, and one with an Arabic name is updated instead of being added again.
+- All editions: the page that makes a backdrop shows the file you chose last, respects the wish for less motion, and turns on a backdrop that was disabled.
+- All editions: restoring the default settings changes all of them or none, and says when some could not be saved.
+- Kali Linux: a moving backdrop is a still picture on battery there too.
+
 ## 0.1.0-beta.78 (2026-12-26)
 
 - All editions: 23 moving backdrops drawn in glowing letters, in Settings, Appearance. None is shown until you choose one, and each goes with every theme.
@@ -537,6 +547,16 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.79 (2026-12-26)
+
+- جميع النسخ: للنافذة شريط واحد بدل شريطين. يحرّك النافذة، وفيه أزرار التصغير والتكبير والإغلاق، وتعمل أيضاً فوق المقدمة والإعدادات والأسئلة.
+- جميع النسخ: في النافذة الضيقة، أو مع حجم واجهة كبير، يتخلى الشريط عن خانة العنوان قبل غيرها.
+- جميع النسخ: إذا لم تُفتح الواجهة خلال 20 ثانية يعود شريط النظام، فيمكن إغلاق النافذة.
+- جميع النسخ: لا تستبدل خلفية تصنعها خلفية أخرى بلا سؤال، ولو تشابه الاسمان، وتُحدَّث الخلفية ذات الاسم العربي بدل أن تُضاف من جديد.
+- جميع النسخ: تعرض صفحة صنع الخلفية آخر ملف اخترته، وتحترم طلب تقليل الحركة، وتفعّل الخلفية التي كانت معطّلة.
+- جميع النسخ: تغيّر استعادة الإعدادات الافتراضية كل الإعدادات أو لا تغيّر شيئاً، وتذكر ما تعذّر حفظه.
+- Kali Linux: تكون الخلفية المتحركة صورة ثابتة عند العمل على البطارية هناك أيضاً.
 
 ### 0.1.0-beta.78 (2026-12-26)
 
