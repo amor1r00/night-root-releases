@@ -18,7 +18,7 @@ English | [العربية](README.ar.md)
 
 ## Overview
 
-OWL ROOT places a real Kali Linux terminal next to a documented library of security tools. Every command explains what it does and what each option means. Choosing a command inserts it into the terminal for review, and nothing runs until you press Enter.
+OWL ROOT places a real Kali Linux terminal next to a documented library of security tools. Every command explains what it does and what each option means. A command you choose is inserted into the terminal for review, and it runs only when you press Enter.
 
 | Edition | Package | How it runs |
 | --- | --- | --- |
@@ -32,11 +32,11 @@ The application is in beta. It was called NIGHT ROOT in its first versions, and 
 - Terminal: a real Kali shell with tabs and split panes. Organized output turns results from tools such as Nmap, Gobuster and Hydra into cards, and exports them as a report.
 - Command library: 112 tools and 540 commands with explanations in English and Arabic, a command builder, and an explainer for any command you paste.
 - Learning: a page for every tool with examples and common mistakes, and ready-made recipes for common tasks.
-- Smart automation: strategies that run only inside the scope you define. The scope is checked before every step, intrusive steps ask first, and an audit log records each decision.
+- Smart automation: strategies that run inside the scope you define. The scope is checked before every step, and a step outside it is blocked; only a strategy you wrote yourself may go outside it, after you approve that step. Intrusive steps ask first, and an audit log records each decision.
 - AI, optional: an assistant that uses your own provider key, and a connection for AI applications on your computer through MCP. Both are off until you set them up.
 - Content packs: add tools, recipes and themes from a reviewed store or from a file. A pack is data only, and every command is shown before installing.
 - Workspace: Kali's files and graphical applications, a text editor, a built-in browser, favorites, and your own tools and recipes.
-- Appearance: ten themes, terminal colour schemes and fonts, and an interface in English or Arabic.
+- Appearance: twelve themes, terminal colour schemes and fonts, and an interface in English or Arabic.
 
 | Smart automation | Recipes |
 | --- | --- |
@@ -66,7 +66,7 @@ chmod +x night-root_*.AppImage
 1. Run `OWL-ROOT_*_x64-setup.exe`. It installs for all accounts and asks for administrator approval.
 2. Open OWL ROOT and follow the setup screen. It installs WSL if it is missing, then a private copy of Kali, separate from any other WSL distribution.
 
-Windows may show a SmartScreen notice because the installer is new. Select More info, then Run anyway.
+Windows may show a SmartScreen notice, because the installer has no publisher certificate that Windows recognizes. Check the file first, as described below. Then select More info and Run anyway.
 
 Wireless tools that need monitor mode do not work on Windows, because WSL 2 has no direct access to Wi-Fi adapters. They work in the Kali edition.
 
@@ -92,8 +92,8 @@ Updates inside the application are signed, and it refuses a file whose signature
 | --- | --- | --- |
 | Operating system | Kali Linux (rolling), x86-64 | Windows 10 version 2004 or later, or Windows 11, x86-64 |
 | Virtualization | Not required | Enabled in the BIOS or UEFI settings |
-| Download | About 6 MB (`.deb`) or 110 MB (`AppImage`) | About 4 MB, then Kali during setup |
-| Disk space | A few megabytes | About 2 GB for Kali, about 7 GB with all tools |
+| Download | About 7 MB (`.deb`) or 110 MB (`AppImage`) | About 5 MB, then Kali during setup |
+| Free disk space | About 120 MB | About 16 GB with all tools, or 4 GB without them |
 
 ## Responsible use
 
