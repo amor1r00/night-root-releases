@@ -4,6 +4,15 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.77 (2026-12-26)
+
+- All editions: an icon at the foot of the side bar, and the first line of the Help menu, open owl-root.github.io in the built-in browser. The site explains every part of the application with short clips.
+- All editions: Settings lists the open-source software inside the application, with the full text of every license and a search.
+- All editions: the Privacy Policy names the public servers that out-of-band detection uses in a nuclei step, and the strategy editor says so beside the setting. The setting stays off until you turn it on.
+- All editions: because the policy changed, the application asks you to accept its documents again when it first starts.
+- All editions: the small window with the version number is now called Version and team.
+- Windows: the texts about the application's own Kali say that it is separate from your other Linux systems. They no longer say that it is isolated.
+
 ## 0.1.0-beta.76 (2026-12-25)
 
 - All editions: corrections from two reviews of the whole application. Updating is recommended.
@@ -518,6 +527,15 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.77 (2026-12-26)
+
+- جميع النسخ: تفتح أيقونة في أسفل الشريط الجانبي، وأول سطر في قائمة «مساعدة»، الموقع owl-root.github.io في المتصفح المدمج. يشرح الموقع كل أقسام التطبيق بمقاطع قصيرة.
+- جميع النسخ: تسرد الإعدادات البرمجيات مفتوحة المصدر التي داخل التطبيق، مع النص الكامل لكل ترخيص، وفيها بحث.
+- جميع النسخ: تذكر سياسة الخصوصية الخوادم العامة التي يستخدمها الكشف عبر قناة خارجية في خطوة nuclei، ويذكرها محرر الاستراتيجيات بجانب الإعداد. ويبقى الإعداد معطّلاً حتى تفعّله.
+- جميع النسخ: لأن السياسة تغيّرت، يطلب التطبيق موافقتك على وثائقه من جديد عند أول تشغيل.
+- جميع النسخ: صار اسم النافذة الصغيرة التي فيها رقم الإصدار «الإصدار والفريق».
+- Windows: تقول النصوص التي تصف نسخة كالي الخاصة بالتطبيق إنها منفصلة عن أنظمة لينكس الأخرى لديك، ولم تعد تصفها بأنها معزولة.
 
 ### 0.1.0-beta.76 (2026-12-25)
 
