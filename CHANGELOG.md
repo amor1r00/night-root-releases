@@ -4,6 +4,16 @@ English | [العربية](#سجل-الإصدارات)
 
 All notable changes to OWL ROOT. Full release notes for each version are available on the [Releases](https://github.com/amor1r00/night-root-releases/releases) page.
 
+## 0.1.0-beta.78 (2026-12-26)
+
+- All editions: 23 moving backdrops drawn in glowing letters, in Settings, Appearance. None is shown until you choose one, and each goes with every theme.
+- All editions: you choose how strongly a backdrop shows, whether it reacts to the mouse, whether it moves, and whether the start page keeps its usual shape over it.
+- All editions: a backdrop can also show behind the terminal, and the text stays readable in every theme and color scheme.
+- All editions: a backdrop is a still picture on battery, without a graphics card, or when the system asks for less motion, unless you choose otherwise.
+- All editions: a page in Extensions turns a picture or a 3D model into a moving backdrop, which you can use or save as a file to share. Your file stays on your computer.
+- All editions: extension packs can hold moving backdrops. They are data only and run no code. A guide for programmers is inside the application.
+- All editions: a button puts the default settings back, for one page of Settings or for all of them, and Undo takes it back.
+
 ## 0.1.0-beta.77 (2026-12-26)
 
 - All editions: an icon at the foot of the side bar, and the first line of the Help menu, open owl-root.github.io in the built-in browser. The site explains every part of the application with short clips.
@@ -527,6 +537,16 @@ All notable changes to OWL ROOT. Full release notes for each version are availab
 [English](#changelog) | العربية
 
 أبرز التغييرات في OWL ROOT. وتتوفر ملاحظات الإصدار الكاملة لكل نسخة في صفحة [الإصدارات](https://github.com/amor1r00/night-root-releases/releases).
+
+### 0.1.0-beta.78 (2026-12-26)
+
+- جميع النسخ: 23 خلفية متحركة مرسومة بحروف مضيئة، في الإعدادات ضمن «المظهر». لا تظهر خلفية حتى تختارها، وتناسب كلها كل المظاهر.
+- جميع النسخ: تختار قوة ظهور الخلفية، وهل تتفاعل مع الفأرة، وهل تتحرك، وهل تحتفظ صفحة البداية بشكلها المعتاد فوقها.
+- جميع النسخ: يمكن أن تظهر الخلفية خلف الطرفية أيضاً، ويبقى النص واضحاً في كل المظاهر وأنظمة الألوان.
+- جميع النسخ: تكون الخلفية صورة ثابتة عند العمل على البطارية، أو من دون بطاقة رسومات، أو عندما يطلب النظام تقليل الحركة، ما لم تختر غير ذلك.
+- جميع النسخ: تحوّل صفحة في قسم الإضافات صورة أو مجسماً ثلاثي الأبعاد إلى خلفية متحركة، تستعملها أو تحفظها في ملف للمشاركة. ويبقى ملفك على جهازك.
+- جميع النسخ: يمكن أن تحتوي حزم الإضافات على خلفيات متحركة. وهي بيانات فقط ولا تشغّل أي شيفرة. وللمبرمجين دليل داخل التطبيق.
+- جميع النسخ: زر يعيد الإعدادات الافتراضية، لصفحة واحدة من الإعدادات أو لها جميعاً، ويعيد «تراجع» ما كان.
 
 ### 0.1.0-beta.77 (2026-12-26)
 
