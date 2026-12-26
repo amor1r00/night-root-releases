@@ -6,6 +6,8 @@
 
 A desktop workspace for the Kali Linux terminal, for Kali Linux and Windows. By the NIGHT ROOT team.
 
+**Documentation: [owl-root.github.io](https://owl-root.github.io/)**
+
 English | [العربية](README.ar.md)
 
 [![Release](https://img.shields.io/github/v/release/amor1r00/night-root-releases?include_prereleases&label=release&color=f5a51d)](https://github.com/amor1r00/night-root-releases/releases)

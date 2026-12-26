@@ -6,6 +6,8 @@
 
 بيئة عمل مكتبية لطرفية كالي لينكس، لنظامي كالي لينكس وويندوز. من فريق NIGHT ROOT.
 
+**الوثائق: [owl-root.github.io](https://owl-root.github.io/ar/)**
+
 [English](README.md) | العربية
 
 [![Release](https://img.shields.io/github/v/release/amor1r00/night-root-releases?include_prereleases&label=release&color=f5a51d)](https://github.com/amor1r00/night-root-releases/releases)
